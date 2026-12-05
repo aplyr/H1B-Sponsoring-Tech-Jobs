@@ -2,21 +2,367 @@
  "version": 1,
  "slug": "h1b-sponsoring-tech-jobs",
  "open": {
-  "bd.com::associate quality engineer": {
-   "id": "6ae0b521d8b6",
-   "company": "Becton Dickinson",
-   "companyUrl": "https://aplyr.ai/companies/bd?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Associate Quality Engineer",
+  "moog.com::intern quality engineering": {
+   "id": "586c6d1d9f52",
+   "company": "Moog",
+   "companyUrl": "https://aplyr.ai/companies/moog?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Intern, Quality Engineering",
    "locations": [
-    "USA NE - Columbus (East)"
+    "Torrance, CA"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T20:22:00.000Z",
+   "url": "https://aplyr.ai/jobs/586c6d1d9f52/intern-quality-engineering?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "rtx.com::program supplier quality engineer ii": {
+   "id": "e5670299ac18",
+   "company": "RTX/Raytheon",
+   "companyUrl": "https://aplyr.ai/companies/rtx?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Program Supplier Quality Engineer II",
+   "locations": [
+    "US-AZ-TUCSON-807 ~ 1151 E Hermans Rd ~ BLDG 807"
    ],
    "level": "Junior",
    "section": "swe",
-   "posted": "2026-12-04",
-   "added": "2026-12-04T20:10:56.000Z",
-   "url": "https://aplyr.ai/jobs/6ae0b521d8b6/associate-quality-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T19:05:03.000Z",
+   "url": "https://aplyr.ai/jobs/e5670299ac18/program-supplier-quality-engineer-ii?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-12-05"
+  },
+  "cccis.com::security intern spring 2027": {
+   "id": "76025fbb89b5",
+   "company": "CCC Intelligent Solutions",
+   "companyUrl": "https://aplyr.ai/companies/cccis?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Security Intern Spring 2027",
+   "locations": [
+    "Chicago (Green St), IL"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T06:14:13.000Z",
+   "url": "https://aplyr.ai/jobs/76025fbb89b5/security-intern-spring-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "iheartmedia.com::national programming group intern": {
+   "id": "fb02f82d0bbf",
+   "company": "iHeartMedia",
+   "companyUrl": "https://aplyr.ai/companies/iheartmedia?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "National Programming Group Intern",
+   "locations": [
+    "New York, NY (55th St)"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T05:51:03.000Z",
+   "url": "https://aplyr.ai/jobs/fb02f82d0bbf/national-programming-group-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "iheartmedia.com::digital product management intern": {
+   "id": "0e65862cb972",
+   "company": "iHeartMedia",
+   "companyUrl": "https://aplyr.ai/companies/iheartmedia?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Digital Product Management Intern",
+   "locations": [
+    "New York, NY (55th St)"
+   ],
+   "level": "Intern",
+   "section": "pm",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T05:51:03.000Z",
+   "url": "https://aplyr.ai/jobs/0e65862cb972/digital-product-management-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "ncrvoyix.com::software engineer intern": {
+   "id": "20199abb1a15",
+   "company": "NCR Voyix",
+   "companyUrl": "https://aplyr.ai/companies/ncrvoyix?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Software Engineer Intern",
+   "locations": [
+    "ATLANTA, GA"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T05:44:00.000Z",
+   "url": "https://aplyr.ai/jobs/20199abb1a15/software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "flatironhealth.com::associate research scientist statistical programming contractor": {
+   "id": "b90a987f7f33",
+   "company": "Flatiron Health",
+   "companyUrl": "https://aplyr.ai/companies/flatironhealth?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Research Scientist, Statistical Programming (Contractor)",
+   "locations": [
+    "Durham office"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T06:00:32.000Z",
+   "pay": "$52–$85/hr",
+   "url": "https://aplyr.ai/jobs/b90a987f7f33/associate-research-scientist-statistical-programming-contractor?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "tp-link.com::junior embedded software engineer linux networking": {
+   "id": "9f3161441cc2",
+   "company": "TP-Link Systems",
+   "companyUrl": "https://aplyr.ai/companies/tp-link?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Junior Embedded Software Engineer - Linux & Networking",
+   "locations": [
+    "Irvine, California"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T02:13:55.000Z",
+   "url": "https://aplyr.ai/jobs/9f3161441cc2/junior-embedded-software-engineer-linux-networking?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "terrapower.com::operations technical data intern": {
+   "id": "d32ece111b11",
+   "company": "TerraPower",
+   "companyUrl": "https://aplyr.ai/companies/terrapower?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Operations Technical Data Intern",
+   "locations": [
+    "Everett, WA"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T04:10:22.000Z",
+   "pay": "$23.15–$30.30/hr",
+   "url": "https://aplyr.ai/jobs/d32ece111b11/operations-technical-data-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "uchicago.edu::data science associate climate institute": {
+   "id": "51b8abd41482",
+   "company": "University of Chicago",
+   "companyUrl": "https://aplyr.ai/companies/uchicago?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Data Science Associate, Climate Institute",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T01:43:14.000Z",
+   "url": "https://aplyr.ai/jobs/51b8abd41482/data-science-associate-climate-institute?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "northwesternmutual.com::associate software engineer": {
+   "id": "36651d43848c",
+   "company": "Northwestern Mutual",
+   "companyUrl": "https://aplyr.ai/companies/northwesternmutual?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Software Engineer",
+   "locations": [
+    "Milwaukee, WI Corporate"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T01:13:55.000Z",
+   "url": "https://aplyr.ai/jobs/36651d43848c/associate-software-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "thyssenkrupp.com::quality inspector i": {
+   "id": "142e602f2cd7",
+   "company": "thyssenkrupp",
+   "companyUrl": "https://aplyr.ai/companies/thyssenkrupp?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Quality Inspector I",
+   "locations": [
+    "Santa Teresa - Industrial Ave"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T00:42:57.000Z",
+   "url": "https://aplyr.ai/jobs/142e602f2cd7/quality-inspector-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "cambiahealth.com::desktop specialist i it support services boise": {
+   "id": "cf8decb70816",
+   "company": "Cambia Health Solutions",
+   "companyUrl": "https://aplyr.ai/companies/cambiahealth?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Desktop Specialist I - IT Support Services (Boise)",
+   "locations": [
+    "Boise, ID"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-05",
+   "added": "2026-12-05T00:22:33.000Z",
+   "url": "https://aplyr.ai/jobs/cf8decb70816/desktop-specialist-i-it-support-services-boise?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "heartflow.com::system test intern summer 2027": {
+   "id": "cc68b39f98d2",
+   "company": "HeartFlow",
+   "companyUrl": "https://aplyr.ai/companies/heartflow?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "System Test Intern (Summer 2027)",
+   "locations": [
+    "San Francisco, California"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T06:15:40.000Z",
+   "pay": "$45–$60/hr",
+   "url": "https://aplyr.ai/jobs/cc68b39f98d2/system-test-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "tactilemedical.com::salesforce software engineer intern": {
+   "id": "19fc360c12b6",
+   "company": "Tactile Medical",
+   "companyUrl": "https://aplyr.ai/companies/tactilemedical?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Salesforce Software Engineer Intern",
+   "locations": [
+    "Minneapolis, Minnesota"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T07:45:22.000Z",
+   "pay": "$24/hr",
+   "url": "https://aplyr.ai/jobs/19fc360c12b6/salesforce-software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "microsoft.com::research intern ai system architecture modeling and performance": {
+   "id": "c9fa1f5fa6e7",
+   "company": "Microsoft",
+   "companyUrl": "https://aplyr.ai/companies/microsoft?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Research Intern - AI System Architecture Modeling and Performance",
+   "locations": [
+    "United States, Washington, Redmond",
+    "United States, Oregon, Hillsboro"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T06:31:35.000Z",
+   "url": "https://aplyr.ai/jobs/c9fa1f5fa6e7/research-intern-ai-system-architecture-modeling-and-performance?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "terrapower.com::digital twin developer intern": {
+   "id": "2b79a74cb1f1",
+   "company": "TerraPower",
+   "companyUrl": "https://aplyr.ai/companies/terrapower?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Digital Twin Developer Intern",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T04:10:22.000Z",
+   "pay": "$23.15–$29.18/hr",
+   "url": "https://aplyr.ai/jobs/2b79a74cb1f1/digital-twin-developer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "terrapower.com::ai developer intern finance": {
+   "id": "155df482c311",
+   "company": "TerraPower",
+   "companyUrl": "https://aplyr.ai/companies/terrapower?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "AI Developer Intern - Finance",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T04:10:22.000Z",
+   "pay": "$23.15–$29.18/hr",
+   "url": "https://aplyr.ai/jobs/155df482c311/ai-developer-intern-finance?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "terrapower.com::ai developer intern hr technology workforce intelligence": {
+   "id": "37d2528e832f",
+   "company": "TerraPower",
+   "companyUrl": "https://aplyr.ai/companies/terrapower?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "AI Developer Intern - HR Technology & Workforce Intelligence",
+   "locations": [
+    "Bellevue, WA"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T04:10:22.000Z",
+   "pay": "$23.15–$29.18/hr",
+   "url": "https://aplyr.ai/jobs/37d2528e832f/ai-developer-intern-hr-technology-workforce-intelligence?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "bosch.com::associate product manager": {
+   "id": "e8285d7450b1",
+   "company": "Bosch",
+   "companyUrl": "https://aplyr.ai/companies/bosch?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Product Manager",
+   "locations": [
+    "Farmington Hills"
+   ],
+   "level": "Junior",
+   "section": "pm",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T05:51:41.000Z",
+   "url": "https://aplyr.ai/jobs/e8285d7450b1/associate-product-manager?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "xometry.com::marketing analytics intern": {
+   "id": "dcdf8951eefa",
+   "company": "Xometry",
+   "companyUrl": "https://aplyr.ai/companies/xometry?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Marketing Analytics Intern",
+   "locations": [
+    "North Bethesda, MD"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T08:00:56.000Z",
+   "pay": "$20/hr",
+   "url": "https://aplyr.ai/jobs/dcdf8951eefa/marketing-analytics-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "gelbergroup.com::infrastructure internship part time school year 2027 graduation": {
+   "id": "1f38356ae88a",
+   "company": "Gelber Group",
+   "companyUrl": "https://aplyr.ai/companies/gelbergroup?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Infrastructure Internship (Part-Time School Year / 2027 Graduation)",
+   "locations": [
+    "Chicago, IL"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T04:20:36.000Z",
+   "pay": "$25/hr",
+   "url": "https://aplyr.ai/jobs/1f38356ae88a/infrastructure-internship-part-time-school-year-2027-graduation?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "gm.com::2027 summer intern ai acceleration engineering": {
    "id": "fe474c152ce6",
@@ -50,6 +396,56 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
+  "affirm.com::software engineer i backend": {
+   "id": "258d3303d899",
+   "company": "Affirm",
+   "companyUrl": "https://aplyr.ai/companies/affirm?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Software Engineer I, Backend",
+   "locations": [
+    "Remote US"
+   ],
+   "remote": true,
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T05:02:07.000Z",
+   "pay": "$130k/yr",
+   "url": "https://aplyr.ai/jobs/258d3303d899/software-engineer-i-backend?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "rtx.com::electrical engineer i production hardware": {
+   "id": "d2e0a034a68e",
+   "company": "RTX/Raytheon",
+   "companyUrl": "https://aplyr.ai/companies/rtx?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Electrical Engineer I - Production Hardware",
+   "locations": [
+    "US-AZ-TUCSON-801 ~ 1151 E Hermans Rd ~ BLDG 801 (External Site)"
+   ],
+   "level": "Junior",
+   "section": "hw",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T19:05:03.000Z",
+   "url": "https://aplyr.ai/jobs/d2e0a034a68e/electrical-engineer-i-production-hardware?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "rtx.com::hwil software engineer i": {
+   "id": "2c4d8126f79f",
+   "company": "RTX/Raytheon",
+   "companyUrl": "https://aplyr.ai/companies/rtx?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "HWIL Software Engineer I",
+   "locations": [
+    "US-AZ-TUCSON-805 ~ 1151 E Hermans Rd ~ BLDG 805"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T19:05:03.000Z",
+   "url": "https://aplyr.ai/jobs/2c4d8126f79f/hwil-software-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "rtx.com::electro optics systems engineer intern summer 2027": {
    "id": "09a3c55cf919",
    "company": "RTX/Raytheon",
@@ -81,6 +477,140 @@
    "url": "https://aplyr.ai/jobs/203e264aeda3/2027-pc-network-support-tech-intern-roy-ut?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
+  },
+  "nike.com::software engineer i": {
+   "id": "13a43b263479",
+   "company": "Nike",
+   "companyUrl": "https://aplyr.ai/companies/nike?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Software Engineer I",
+   "locations": [
+    "Beaverton, Oregon"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T18:51:49.000Z",
+   "url": "https://aplyr.ai/jobs/13a43b263479/software-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-04"
+  },
+  "tanium.com::product management intern summer 2027": {
+   "id": "b4b9df62adff",
+   "company": "Tanium",
+   "companyUrl": "https://aplyr.ai/companies/tanium?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Product Management Intern – Summer 2027",
+   "locations": [
+    "Addison, TX (Hybrid)",
+    "Bellevue, WA (Hybrid)",
+    "Durham, NC (Hybrid)",
+    "Walnut Creek, CA (Hybrid)"
+   ],
+   "level": "Intern",
+   "section": "pm",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T07:45:22.000Z",
+   "pay": "$45–$60/hr",
+   "url": "https://aplyr.ai/jobs/b4b9df62adff/product-management-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "medtronic.com::quality engineer i brooklyn center mn": {
+   "id": "1d29cea04602",
+   "company": "Medtronic",
+   "companyUrl": "https://aplyr.ai/companies/medtronic?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Quality Engineer I - Brooklyn Center, MN",
+   "locations": [
+    "Brooklyn Center, Minnesota"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T18:01:19.000Z",
+   "url": "https://aplyr.ai/jobs/1d29cea04602/quality-engineer-i-brooklyn-center-mn?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "crossriver.com::analyst associate information security": {
+   "id": "e49a49f7d797",
+   "company": "Cross River Bank",
+   "companyUrl": "https://aplyr.ai/companies/crossriver?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Analyst/Associate, Information Security",
+   "locations": [
+    "Fort Lee, New Jersey"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T05:31:10.000Z",
+   "pay": "$80k–$120k/yr",
+   "url": "https://aplyr.ai/jobs/e49a49f7d797/analystassociate-information-security?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "attentive.com::analyst gtm fp a": {
+   "id": "3be16bb8dfe1",
+   "company": "Attentive",
+   "companyUrl": "https://aplyr.ai/companies/attentive?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Analyst, GTM FP&A",
+   "locations": [
+    "New York, NY (Hybrid)"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T05:02:07.000Z",
+   "pay": "$95k–$120k/yr",
+   "url": "https://aplyr.ai/jobs/3be16bb8dfe1/analyst-gtm-fpa?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "baxter.com::associate iii quality": {
+   "id": "7d3bca9d0778",
+   "company": "Baxter International",
+   "companyUrl": "https://aplyr.ai/companies/baxter?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate III, Quality",
+   "locations": [
+    "Marion, North Carolina"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T17:41:25.000Z",
+   "url": "https://aplyr.ai/jobs/7d3bca9d0778/associate-iii-quality?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "baxter.com::associate data scientist co op": {
+   "id": "40f7a8e8915e",
+   "company": "Baxter International",
+   "companyUrl": "https://aplyr.ai/companies/baxter?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Data Scientist Co-op",
+   "locations": [
+    "Skaneateles, NY"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T17:41:25.000Z",
+   "url": "https://aplyr.ai/jobs/40f7a8e8915e/associate-data-scientist-co-op?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "baxter.com::associate ii quality": {
+   "id": "56baf86e325b",
+   "company": "Baxter International",
+   "companyUrl": "https://aplyr.ai/companies/baxter?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate II, Quality",
+   "locations": [
+    "Cleveland, Mississippi"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T17:41:25.000Z",
+   "url": "https://aplyr.ai/jobs/56baf86e325b/associate-ii-quality?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "comcast.com::software engineer 1": {
    "id": "f749d66cb46a",
@@ -130,6 +660,38 @@
    "url": "https://aplyr.ai/jobs/91866e0aae8f/usa-security-associate-manufacturing-starting-pay-2080-tu-fr-730a-4p?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
+  },
+  "ingredion.com::associate quality control analyst": {
+   "id": "de7d03caa4be",
+   "company": "Ingredion",
+   "companyUrl": "https://aplyr.ai/companies/ingredion?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Quality Control Analyst",
+   "locations": [
+    "South Sioux City, NE"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T07:03:59.000Z",
+   "url": "https://aplyr.ai/jobs/de7d03caa4be/associate-quality-control-analyst?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "acushnetholdingscorp.com::associate product developer": {
+   "id": "fc60208c8e4d",
+   "company": "Acushnet Holdings",
+   "companyUrl": "https://aplyr.ai/companies/acushnetholdingscorp?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Product Developer",
+   "locations": [
+    "Fairhaven, Massachusetts"
+   ],
+   "level": "Junior",
+   "section": "pm",
+   "posted": "2026-12-04",
+   "added": "2026-12-05T06:45:25.000Z",
+   "url": "https://aplyr.ai/jobs/fc60208c8e4d/associate-product-developer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "uhy-us.com::2027 audit summer internship connecticut": {
    "id": "4acfd9106a50",
@@ -227,57 +789,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-02"
   },
-  "abbvie.com::associate front end software engineer ii": {
-   "id": "80849e3f31d5",
-   "company": "AbbVie",
-   "companyUrl": "https://aplyr.ai/companies/abbvie?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Associate Front-End Software Engineer II",
-   "locations": [
-    "North Chicago"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-04",
-   "added": "2026-12-04T05:52:18.000Z",
-   "pay": "$65.5k–$125.5k/yr",
-   "url": "https://aplyr.ai/jobs/80849e3f31d5/associate-front-end-software-engineer-ii?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-04"
-  },
-  "abbvie.com::associate data engineer i": {
-   "id": "f8d623323a1e",
-   "company": "AbbVie",
-   "companyUrl": "https://aplyr.ai/companies/abbvie?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Associate Data Engineer I",
-   "locations": [
-    "Mettawa"
-   ],
-   "level": "Junior",
-   "section": "data",
-   "posted": "2026-12-04",
-   "added": "2026-12-04T05:52:18.000Z",
-   "pay": "$58,656–$103,500/yr",
-   "url": "https://aplyr.ai/jobs/f8d623323a1e/associate-data-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-04"
-  },
-  "abbvie.com::associate full stack software engineer ii": {
-   "id": "d458ceee1a22",
-   "company": "AbbVie",
-   "companyUrl": "https://aplyr.ai/companies/abbvie?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Associate Full-Stack Software Engineer II",
-   "locations": [
-    "Mettawa"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-04",
-   "added": "2026-12-04T05:52:18.000Z",
-   "pay": "$65.5k–$125.5k/yr",
-   "url": "https://aplyr.ai/jobs/d458ceee1a22/associate-full-stack-software-engineer-ii?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-04"
-  },
   "dxc.com::analyst i software engineering": {
    "id": "c9a64d648b6a",
    "company": "DXC Technology",
@@ -358,55 +869,37 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
-  "abbvie.com::associate data engineer ii": {
-   "id": "b37511ccf3bc",
-   "company": "AbbVie",
-   "companyUrl": "https://aplyr.ai/companies/abbvie?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Associate Data Engineer II",
+  "cambridgeassociates.com::data science ai engineer internship program": {
+   "id": "c81efd27f9f0",
+   "company": "Cambridge Associates",
+   "companyUrl": "https://aplyr.ai/companies/cambridgeassociates?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Data Science & AI Engineer Internship Program",
    "locations": [
-    "Mettawa"
+    "Boston"
    ],
-   "level": "Junior",
+   "level": "Intern",
    "section": "data",
    "posted": "2026-12-04",
-   "added": "2026-12-04T05:52:18.000Z",
-   "pay": "$65.5k–$125.5k/yr",
-   "url": "https://aplyr.ai/jobs/b37511ccf3bc/associate-data-engineer-ii?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "added": "2026-12-05T01:33:41.000Z",
+   "url": "https://aplyr.ai/jobs/c81efd27f9f0/data-science-ai-engineer-internship-program?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-12-05"
   },
-  "fedex.com::full stack developer i": {
-   "id": "323a54bfad2b",
-   "company": "FedEx Freight",
-   "companyUrl": "https://aplyr.ai/companies/fedex?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Full Stack Developer I",
+  "alcon.com::associate i electromechanical technical support": {
+   "id": "86f8b3a68cdb",
+   "company": "Alcon",
+   "companyUrl": "https://aplyr.ai/companies/alcon?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate I Electromechanical Technical Support",
    "locations": [
-    "FXF-US/USA/FXFGO/Corporate Headquarters"
+    "Johns Creek, Georgia"
    ],
    "level": "Junior",
-   "section": "swe",
+   "section": "hw",
    "posted": "2026-12-04",
-   "added": "2026-12-04T00:52:14.000Z",
-   "url": "https://aplyr.ai/jobs/323a54bfad2b/full-stack-developer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "added": "2026-12-05T00:02:07.000Z",
+   "url": "https://aplyr.ai/jobs/86f8b3a68cdb/associate-i-electromechanical-technical-support?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-12-04"
-  },
-  "trace3.com::cloud engineer i": {
-   "id": "aa9223bdb694",
-   "company": "Trace3",
-   "companyUrl": "https://aplyr.ai/companies/trace3?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Cloud Engineer I",
-   "locations": [
-    "Denver, CO"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-04",
-   "added": "2026-12-04T07:45:50.000Z",
-   "pay": "$85,001–$103,371/yr",
-   "url": "https://aplyr.ai/jobs/aa9223bdb694/cloud-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-12-05"
   },
   "visa.com::associate cybersecurity engineer intern 2027 ashburn va": {
    "id": "6f78539eac2e",
@@ -505,6 +998,38 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
+  "lockheedmartin.com::early career model based test engineer": {
+   "id": "75f83a57d5fe",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Early Career Model Based Test Engineer",
+   "locations": [
+    "Littleton, CO"
+   ],
+   "level": "New grad",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/75f83a57d5fe/early-career-model-based-test-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "lockheedmartin.com::environmental functional test asc": {
+   "id": "0734410ddd42",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Environmental & Functional Test Asc",
+   "locations": [
+    "Littleton, CO"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/0734410ddd42/environmental-functional-test-asc?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-10-31"
+  },
   "microsoft.com::research intern ai for digital fabrication models materials and machines": {
    "id": "e7a81f28a52c",
    "company": "Microsoft",
@@ -536,6 +1061,29 @@
    "url": "https://aplyr.ai/jobs/8def38ddcef2/associate-distinguished-engineer-sap-solution-architect-manufacturing?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
+  },
+  "lockheedmartin.com::software engineer e2": {
+   "id": "85d9494aa4e4",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Software Engineer - E2",
+   "locations": [
+    "Orlando, FL",
+    "Cape Canaveral, FL",
+    "Fort Worth, TX",
+    "Marietta, GA",
+    "King of Prussia, PA",
+    "Sunnyvale, CA",
+    "Littleton, CO",
+    "Highlands Ranch, CO"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/85d9494aa4e4/software-engineer-e2?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-10-19"
   },
   "globalfoundries.com::silicon photonics process integration engineering intern summer 2027": {
    "id": "ebb8650af905",
@@ -715,6 +1263,38 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
+  "lockheedmartin.com::data analyst asc early career": {
+   "id": "39f4b00b8489",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Data Analyst Asc - Early Career",
+   "locations": [
+    "Fort Worth, TX"
+   ],
+   "level": "New grad",
+   "section": "data",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/39f4b00b8489/data-analyst-asc-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-15"
+  },
+  "lockheedmartin.com::data engineer asc early career": {
+   "id": "d6be244b157c",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Data Engineer Asc - Early Career",
+   "locations": [
+    "Fort Worth, TX"
+   ],
+   "level": "New grad",
+   "section": "data",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/d6be244b157c/data-engineer-asc-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "abbvie.com::2027 agentic ai intern phd": {
    "id": "f25116893a76",
    "company": "AbbVie",
@@ -860,6 +1440,49 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
+  "lockheedmartin.com::software engineer early career": {
+   "id": "89ea79ee6029",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Software Engineer - Early Career",
+   "locations": [
+    "Herndon, VA",
+    "Huntsville, AL",
+    "Liverpool, NY",
+    "Moorestown, NJ",
+    "Littleton, CO",
+    "King of Prussia, PA",
+    "Highlands Ranch, CO",
+    "Owego, NY",
+    "Stratford, CT",
+    "Rockville, MD",
+    "Bethesda, MD",
+    "Houston, TX"
+   ],
+   "level": "New grad",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/89ea79ee6029/software-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-10-19"
+  },
+  "baxter.com::on site support specialist gss indianapolis indiana": {
+   "id": "700c439692b8",
+   "company": "Baxter International",
+   "companyUrl": "https://aplyr.ai/companies/baxter?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "On-Site Support Specialist, GSS - Indianapolis, Indiana",
+   "locations": [
+    "Indianapolis, Indiana"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T17:41:25.000Z",
+   "url": "https://aplyr.ai/jobs/700c439692b8/on-site-support-specialist-gss-indianapolis-indiana?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "intel.com::soc design verification intern 2026 intern": {
    "id": "369fa976f2d7",
    "company": "Intel",
@@ -876,6 +1499,23 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
+  "lockheedmartin.com::systems integration test engineer asc e1": {
+   "id": "0c2f5f8a2319",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Systems Integration/Test Engineer Asc - E1",
+   "locations": [
+    "Littleton, CO",
+    "Sunnyvale, CA"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/0c2f5f8a2319/systems-integrationtest-engineer-asc-e1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10"
+  },
   "walmart.com::com quality assurance assoc sortable": {
    "id": "e19c884b9041",
    "company": "Walmart",
@@ -891,6 +1531,25 @@
    "url": "https://aplyr.ai/jobs/e19c884b9041/com-quality-assurance-assoc-sortable?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
+  },
+  "lockheedmartin.com::security rep asc e1": {
+   "id": "9b90a479abe1",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Security Rep Asc - E1",
+   "locations": [
+    "Orlando, FL",
+    "Virtual Two, WA",
+    "Eglin AFB, FL",
+    "Cherry Point, NC"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/9b90a479abe1/security-rep-asc-e1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-10-23"
   },
   "paconsulting.com::early career growth strategy analyst 2027": {
    "id": "d15f981917c5",
@@ -909,6 +1568,39 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
+  "lockheedmartin.com::f 35 information system security officer eglin afb entry level": {
+   "id": "bd54c20af3f4",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "F-35 Information System Security Officer - Eglin AFB (Entry Level)",
+   "locations": [
+    "Eglin AFB, FL"
+   ],
+   "level": "New grad",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/bd54c20af3f4/f-35-information-system-security-officer-eglin-afb-entry-level?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "lockheedmartin.com::strategic operations research analyst associate early career": {
+   "id": "55966baa0f38",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Strategic Operations Research Analyst Associate - Early Career",
+   "locations": [
+    "Huntsville, AL",
+    "King of Prussia, PA"
+   ],
+   "level": "New grad",
+   "section": "data",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/55966baa0f38/strategic-operations-research-analyst-associate-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-10-31"
+  },
   "coca-colacompany.com::data engineer i": {
    "id": "ea25d6bed3d7",
    "company": "Coca-Cola",
@@ -924,6 +1616,22 @@
    "url": "https://aplyr.ai/jobs/ea25d6bed3d7/data-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
+  },
+  "ebi.com::quality assurance specialist": {
+   "id": "5079d3f5148c",
+   "company": "Ensign-Bickford",
+   "companyUrl": "https://aplyr.ai/companies/ebi?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Quality Assurance Specialist",
+   "locations": [
+    "Moorpark, CA"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T13:32:54.000Z",
+   "url": "https://aplyr.ai/jobs/5079d3f5148c/quality-assurance-specialist?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "boozallen.com::cybersecurity it specialist": {
    "id": "8e2e31143346",
@@ -1101,6 +1809,38 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
+  "adobe.com::2027 university graduate machine learning engineer": {
+   "id": "418f89b0ec85",
+   "company": "Adobe",
+   "companyUrl": "https://aplyr.ai/companies/adobe?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "2027 University Graduate - Machine Learning Engineer",
+   "locations": [
+    "San Jose"
+   ],
+   "level": "New grad",
+   "section": "data",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T05:51:03.000Z",
+   "url": "https://aplyr.ai/jobs/418f89b0ec85/2027-university-graduate-machine-learning-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "labcorp.com::data manager i": {
+   "id": "7494e4951464",
+   "company": "Labcorp",
+   "companyUrl": "https://aplyr.ai/companies/labcorp?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "data Manager I",
+   "locations": [
+    "Bengaluru India"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T05:51:03.000Z",
+   "url": "https://aplyr.ai/jobs/7494e4951464/data-manager-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "nvidia.com::backend compiler engineer new college grad 2026": {
    "id": "b05ab08622c1",
    "company": "NVIDIA",
@@ -1230,21 +1970,21 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
-  "workato.com::intern product management": {
-   "id": "1fa0349d18b9",
-   "company": "Workato",
-   "companyUrl": "https://aplyr.ai/companies/workato?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Intern, Product Management",
+  "georgia.gov::developer 1": {
+   "id": "f8ac58e28da9",
+   "company": "State of Georgia",
+   "companyUrl": "https://aplyr.ai/companies/georgia?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Developer 1",
    "locations": [
-    "Palo Alto, California"
+    "Atlanta"
    ],
-   "level": "Intern",
-   "section": "pm",
+   "level": "Junior",
+   "section": "swe",
    "posted": "2026-12-03",
-   "added": "2026-12-03T08:01:49.000Z",
-   "url": "https://aplyr.ai/jobs/1fa0349d18b9/intern-product-management?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "added": "2026-12-05T01:03:42.000Z",
+   "url": "https://aplyr.ai/jobs/f8ac58e28da9/developer-1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-12-03"
+   "firstSeen": "2026-12-05"
   },
   "symbotic.com::intern robot perception": {
    "id": "7324c669ca83",
@@ -1277,6 +2017,22 @@
    "url": "https://aplyr.ai/jobs/442a2a62685a/systems-development-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
+  },
+  "qualcomm.com::support engineer associate": {
+   "id": "1b374f1b79dd",
+   "company": "Qualcomm",
+   "companyUrl": "https://aplyr.ai/companies/qualcomm?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Support Engineer, Associate",
+   "locations": [
+    "Boulder, Colorado"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-03",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/1b374f1b79dd/support-engineer-associate?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "jpmorganchase.com::product manager pricing and profitability associate": {
    "id": "1cc8192edfbe",
@@ -1344,22 +2100,6 @@
    "posted": "2026-12-02",
    "added": "2026-12-03T07:00:34.000Z",
    "url": "https://aplyr.ai/jobs/2ad57ecc6bd5/software-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-03"
-  },
-  "materion.com::associate quality engineer": {
-   "id": "07d24760a13f",
-   "company": "Materion",
-   "companyUrl": "https://aplyr.ai/companies/materion?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Associate Quality Engineer",
-   "locations": [
-    "Westford, MA"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-02",
-   "added": "2026-12-02T22:42:40.000Z",
-   "url": "https://aplyr.ai/jobs/07d24760a13f/associate-quality-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-03"
   },
@@ -1450,8 +2190,8 @@
    "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
    "title": "Cyber Security Intern - Summer 2027",
    "locations": [
-    "Boulder, CO",
-    "Longmont, CO"
+    "Longmont, CO",
+    "Boulder, CO"
    ],
    "level": "Intern",
    "section": "swe",
@@ -1492,6 +2232,22 @@
    "url": "https://aplyr.ai/jobs/45aa693d6980/associate-distinguished-engineer-sap-architect-s4hana-transformations?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
+  },
+  "lockheedmartin.com::comp repair b": {
+   "id": "96aa3529b5e3",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Comp Repair B",
+   "locations": [
+    "Troy, AL"
+   ],
+   "level": "Junior",
+   "section": "hw",
+   "posted": "2026-12-02",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/96aa3529b5e3/comp-repair-b?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "gelbergroup.com::associate software engineer software engineer trading applications team": {
    "id": "5ba4df76cd4f",
@@ -1543,6 +2299,22 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-03"
   },
+  "lockheedmartin.com::customer deployment integrator level 1": {
+   "id": "4be3b49a8a3b",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Customer Deployment Integrator - Level 1",
+   "locations": [
+    "Fort Worth, TX"
+   ],
+   "level": "New grad",
+   "section": "swe",
+   "posted": "2026-12-02",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/4be3b49a8a3b/customer-deployment-integrator-level-1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "tactilemedical.com::quality engineer intern": {
    "id": "e3cc1835f97f",
    "company": "Tactile Medical",
@@ -1559,6 +2331,22 @@
    "url": "https://aplyr.ai/jobs/e3cc1835f97f/quality-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-03"
+  },
+  "lockheedmartin.com::assembly inspector b": {
+   "id": "b62967c3d05a",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Assembly Inspector B",
+   "locations": [
+    "Archbald, PA"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-02",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/b62967c3d05a/assembly-inspector-b?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "bms.com::phd co op spatial and multimodal biomarker ai": {
    "id": "d765d2b73552",
@@ -1591,6 +2379,23 @@
    "url": "https://aplyr.ai/jobs/b5d632061849/specialist-sterility-assurance-quality-shop-floor?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
+  },
+  "lockheedmartin.com::ai research engineer intern": {
+   "id": "c100082107a8",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "AI Research Engineer Intern",
+   "locations": [
+    "Virtual Three, MI",
+    "Virtual Three, AL"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-12-02",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/c100082107a8/ai-research-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-12"
   },
   "northropgrumman.com::radar signal processing engineer level 2 or 3 aht": {
    "id": "935439f640e3",
@@ -1866,21 +2671,28 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-03"
   },
-  "nike.com::software engineer i": {
-   "id": "f55fc5a5104d",
-   "company": "Nike",
-   "companyUrl": "https://aplyr.ai/companies/nike?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Software Engineer I",
+  "lockheedmartin.com::software engineer asc early career": {
+   "id": "16fb34e178dc",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Software Engineer Asc - Early Career",
    "locations": [
-    "Beaverton, Oregon"
+    "Manassas, VA",
+    "Highlands Ranch, CO",
+    "Orlando, FL",
+    "Littleton, CO",
+    "King of Prussia, PA",
+    "Fort Worth, TX",
+    "Marietta, GA",
+    "Palmdale, CA"
    ],
-   "level": "Junior",
+   "level": "New grad",
    "section": "swe",
    "posted": "2026-12-02",
-   "added": "2026-12-03T18:51:44.000Z",
-   "url": "https://aplyr.ai/jobs/f55fc5a5104d/software-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/16fb34e178dc/software-engineer-asc-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-12-04"
+   "firstSeen": "2026-10-19"
   },
   "micron.com::intern sales operations ai": {
    "id": "43c5c8ec863d",
@@ -1930,6 +2742,22 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
   },
+  "lockheedmartin.com::electrical engineer intern": {
+   "id": "25f34c9503e4",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Electrical Engineer- Intern",
+   "locations": [
+    "Cape Canaveral, FL"
+   ],
+   "level": "Intern",
+   "section": "hw",
+   "posted": "2026-12-02",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/25f34c9503e4/electrical-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "tactilemedical.com::quality systems intern": {
    "id": "fe94ca4950f2",
    "company": "Tactile Medical",
@@ -1946,6 +2774,22 @@
    "url": "https://aplyr.ai/jobs/fe94ca4950f2/quality-systems-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-03"
+  },
+  "lockheedmartin.com::hardware engineer asc early career": {
+   "id": "9db7a0e299fa",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Hardware Engineer Asc - Early Career",
+   "locations": [
+    "Hanover, MD"
+   ],
+   "level": "New grad",
+   "section": "hw",
+   "posted": "2026-12-02",
+   "added": "2026-12-05T11:35:01.000Z",
+   "url": "https://aplyr.ai/jobs/9db7a0e299fa/hardware-engineer-asc-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "langan.com::intern co op gis summer 2027": {
    "id": "8d40f675c14e",
@@ -2013,6 +2857,23 @@
    "url": "https://aplyr.ai/jobs/ba49e5141e36/devops-software-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-03"
+  },
+  "wellsfargo.com::associate corporate security guard": {
+   "id": "caea1c017ab6",
+   "company": "Wells Fargo",
+   "companyUrl": "https://aplyr.ai/companies/wellsfargo?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Corporate Security Guard",
+   "locations": [
+    "SAN ANTONIO, TX",
+    "ORLANDO, FL"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-02",
+   "added": "2026-12-05T13:38:08.000Z",
+   "url": "https://aplyr.ai/jobs/caea1c017ab6/associate-corporate-security-guard?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "moog.com::intern it computer science data analytics": {
    "id": "9a037cffa757",
@@ -2284,22 +3145,6 @@
    "posted": "2026-12-02",
    "added": "2026-12-02T05:28:31.000Z",
    "url": "https://aplyr.ai/jobs/60dce866ccf9/data-science-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-02"
-  },
-  "mskcc.org::security guard i nyc sites full time must be flexible": {
-   "id": "154e4bdecdc8",
-   "company": "Memorial Sloan Kettering Cancer Center",
-   "companyUrl": "https://aplyr.ai/companies/mskcc?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Security Guard I - NYC Sites Full-time(Must be Flexible)",
-   "locations": [
-    "New York, NY"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-02",
-   "added": "2026-12-02T02:33:29.000Z",
-   "url": "https://aplyr.ai/jobs/154e4bdecdc8/security-guard-i-nyc-sites-full-timemust-be-flexible?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-02"
   },
@@ -2695,6 +3540,22 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-02"
   },
+  "dexcom.com::desktop support specialist 2": {
+   "id": "3331befd3e1a",
+   "company": "Dexcom",
+   "companyUrl": "https://aplyr.ai/companies/dexcom?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Desktop Support Specialist 2",
+   "locations": [
+    "Mesa, Arizona"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-01",
+   "added": "2026-12-04T22:42:43.000Z",
+   "url": "https://aplyr.ai/jobs/3331befd3e1a/desktop-support-specialist-2?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "tysonfoods.com::fsqa techician 2nd shift rogers ar": {
    "id": "8637a9038cda",
    "company": "Tyson Foods",
@@ -2760,22 +3621,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-02"
   },
-  "citi.com::banking investment banking summer analyst boston technology software us 2028": {
-   "id": "c785a45c5ec0",
-   "company": "Citigroup",
-   "companyUrl": "https://aplyr.ai/companies/citi?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Banking - Investment Banking, Summer Analyst, Boston Technology Software - US, 2028",
-   "locations": [
-    "Boston Massachusetts United States"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-12-01",
-   "added": "2026-12-01T21:52:14.000Z",
-   "url": "https://aplyr.ai/jobs/c785a45c5ec0/banking-investment-banking-summer-analyst-boston-technology-software-us-2028?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-02"
-  },
   "sra.samsung.com::2027 summer intern ai algorithm design for 6g wireless communication": {
    "id": "ea227800d5cd",
    "company": "Samsung Research America",
@@ -2808,29 +3653,6 @@
    "url": "https://aplyr.ai/jobs/e3d53a8d3c4e/product-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-02"
-  },
-  "lockheedmartin.com::software engineer e2": {
-   "id": "c16fe5122e29",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Software Engineer - E2",
-   "locations": [
-    "Orlando, FL",
-    "King of Prussia, PA",
-    "Sunnyvale, CA",
-    "Littleton, CO",
-    "Highlands Ranch, CO",
-    "Marietta, GA",
-    "Fort Worth, TX"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-01",
-   "added": "2026-12-02T11:33:39.000Z",
-   "pay": "$81.1k–$150.5k/yr",
-   "url": "https://aplyr.ai/jobs/c16fe5122e29/software-engineer-e2?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-19"
   },
   "intuitive.com::product analytics data science intern": {
    "id": "ca4bc18c59df",
@@ -3624,30 +4446,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-02"
   },
-  "lockheedmartin.com::software engineer asc early career": {
-   "id": "30b64cac4d46",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Software Engineer Asc - Early Career",
-   "locations": [
-    "Highlands Ranch, CO",
-    "Orlando, FL",
-    "Littleton, CO",
-    "Manassas, VA",
-    "King of Prussia, PA",
-    "Fort Worth, TX",
-    "Marietta, GA",
-    "Palmdale, CA"
-   ],
-   "level": "New grad",
-   "section": "swe",
-   "posted": "2026-12-01",
-   "added": "2026-12-01T11:33:37.000Z",
-   "pay": "$75.4k–$140k/yr",
-   "url": "https://aplyr.ai/jobs/30b64cac4d46/software-engineer-asc-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-19"
-  },
   "costargroup.com::security engineer intern arlington va": {
    "id": "2d9c372d6b3f",
    "company": "CoStar Group",
@@ -4150,22 +4948,6 @@
    "url": "https://aplyr.ai/jobs/b45bf4d29a7b/ai-junior-designer-associate?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-02"
-  },
-  "jpmorganchase.com::credit card fraud specialist i": {
-   "id": "6380b5f694af",
-   "company": "JPMorgan Chase",
-   "companyUrl": "https://aplyr.ai/companies/jpmorganchase?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Credit Card Fraud Specialist I",
-   "locations": [
-    "Heathrow, FL"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-12-01",
-   "added": "2026-12-02T11:16:57.000Z",
-   "url": "https://aplyr.ai/jobs/6380b5f694af/credit-card-fraud-specialist-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-03"
   },
   "centene.com::pharmacy services data analytics undergraduate summer intern": {
    "id": "60cc6d16cb2b",
@@ -5893,33 +6675,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-25"
   },
-  "lockheedmartin.com::software engineer early career": {
-   "id": "9813508b05b6",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Software Engineer - Early Career",
-   "locations": [
-    "Moorestown, NJ",
-    "Littleton, CO",
-    "King of Prussia, PA",
-    "Liverpool, NY",
-    "Highlands Ranch, CO",
-    "Owego, NY",
-    "Stratford, CT",
-    "Herndon, VA",
-    "Rockville, MD",
-    "Bethesda, MD",
-    "Houston, TX"
-   ],
-   "level": "New grad",
-   "section": "swe",
-   "posted": "2026-11-24",
-   "added": "2026-11-25T11:34:48.000Z",
-   "pay": "$61,500–$116,455/yr",
-   "url": "https://aplyr.ai/jobs/9813508b05b6/software-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-19"
-  },
   "lockheedmartin.com::embedded software engineering intern summer 2027": {
    "id": "9cdb8d8a5096",
    "company": "Lockheed Martin",
@@ -6900,8 +7655,7 @@
     "North Carolina - Charlotte",
     "California - Irvine",
     "Colorado - Lakewood",
-    "Washington - Pullman",
-    "Michigan - Plymouth"
+    "Washington - Pullman"
    ],
    "level": "Intern",
    "section": "hw",
@@ -8244,23 +8998,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-21"
   },
-  "servicenow.com::security software engineer intern": {
-   "id": "33bd01cf1681",
-   "company": "ServiceNow",
-   "companyUrl": "https://aplyr.ai/companies/servicenow?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Security Software Engineer Intern",
-   "locations": [
-    "Kirkland"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-11-20",
-   "added": "2026-11-21T05:49:57.000Z",
-   "pay": "$58.96/hr",
-   "url": "https://aplyr.ai/jobs/33bd01cf1681/security-software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-21"
-  },
   "microsoft.com::research intern ai machine learning numerics efficiency": {
    "id": "f13ed988bde3",
    "company": "Microsoft",
@@ -8538,24 +9275,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-20"
   },
-  "lockheedmartin.com::security rep asc e1": {
-   "id": "4995fb471fe1",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Security Rep Asc - E1",
-   "locations": [
-    "Eglin AFB, FL",
-    "Cherry Point, NC"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-20",
-   "added": "2026-11-21T11:33:44.000Z",
-   "pay": "$44.5k–$82.7k/yr",
-   "url": "https://aplyr.ai/jobs/4995fb471fe1/security-rep-asc-e1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-23"
-  },
   "hpe.com::associate digital architect supplier onboarding": {
    "id": "db644f9f6d36",
    "company": "HPE",
@@ -8575,22 +9294,6 @@
    "url": "https://aplyr.ai/jobs/db644f9f6d36/associate-digital-architect-supplier-onboarding?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-26"
-  },
-  "jpmorganchase.com::product associate digital channels healthcare payments": {
-   "id": "8895b7d344fc",
-   "company": "JPMorgan Chase",
-   "companyUrl": "https://aplyr.ai/companies/jpmorganchase?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Product Associate, Digital Channels - Healthcare Payments",
-   "locations": [
-    "Philadelphia, PA"
-   ],
-   "level": "Junior",
-   "section": "pm",
-   "posted": "2026-11-20",
-   "added": "2026-11-21T11:16:26.000Z",
-   "url": "https://aplyr.ai/jobs/8895b7d344fc/product-associate-digital-channels-healthcare-payments?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-21"
   },
   "carrier.com::digital technology intern summer": {
    "id": "b6f307182104",
@@ -9096,23 +9799,6 @@
    "url": "https://aplyr.ai/jobs/0d278b8c9b0e/2027-quantitative-masters-internship-program-technology-analytics-modeling-new-y?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-19"
-  },
-  "lockheedmartin.com::data analyst asc early career": {
-   "id": "3151ee25a872",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Data Analyst Asc - Early Career",
-   "locations": [
-    "Fort Worth, TX"
-   ],
-   "level": "New grad",
-   "section": "data",
-   "posted": "2026-11-19",
-   "added": "2026-11-22T11:36:03.000Z",
-   "pay": "$58.2k–$108.2k/yr",
-   "url": "https://aplyr.ai/jobs/3151ee25a872/data-analyst-asc-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-15"
   },
   "lockheedmartin.com::ai research engineer entry level": {
    "id": "9f1c4d3cc67a",
@@ -9647,8 +10333,7 @@
    "companyUrl": "https://aplyr.ai/companies/hpe?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
    "title": "Systems / Software Engineer I Graduate",
    "locations": [
-    "Sunnyvale, California",
-    "Houston, Texas"
+    "Sunnyvale, California"
    ],
    "level": "New grad",
    "section": "swe",
@@ -10084,23 +10769,6 @@
    "url": "https://aplyr.ai/jobs/d15fe2ad6377/service-reliability-intern-undergraduate?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-04"
-  },
-  "pyrotek.com::intern product management": {
-   "id": "78e08c544808",
-   "company": "Pyrotek",
-   "companyUrl": "https://aplyr.ai/companies/pyrotek?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Intern - Product Management",
-   "locations": [
-    "Spokane"
-   ],
-   "level": "Intern",
-   "section": "pm",
-   "posted": "2026-11-18",
-   "added": "2026-11-20T11:03:32.000Z",
-   "pay": "$22/hr",
-   "url": "https://aplyr.ai/jobs/78e08c544808/intern-product-management?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-02"
   },
   "samsung.com/semiconductor::intern architecture research engineer moe placement for serving at scale": {
    "id": "85dcbc0ac0d9",
@@ -11220,6 +11888,38 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-29"
   },
+  "newrez.com::trail rising leaders program software engineering": {
+   "id": "9ef7dfae8873",
+   "company": "Newrez",
+   "companyUrl": "https://aplyr.ai/companies/newrez?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "TRAIL Rising Leaders Program - Software Engineering",
+   "locations": [
+    "TX, Coppell"
+   ],
+   "level": "New grad",
+   "section": "swe",
+   "posted": "2026-11-17",
+   "added": "2026-11-30T14:18:57.000Z",
+   "url": "https://aplyr.ai/jobs/9ef7dfae8873/trail-rising-leaders-program-software-engineering?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "nttdata.com::4242 security officer l1": {
+   "id": "1b11ba323373",
+   "company": "NTT DATA",
+   "companyUrl": "https://aplyr.ai/companies/nttdata?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "4242 - Security Officer L1",
+   "locations": [
+    "Hillsboro, Oregon"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-17",
+   "added": "2026-11-30T14:18:57.000Z",
+   "url": "https://aplyr.ai/jobs/1b11ba323373/4242-security-officer-l1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "smith-nephew.com::intern optics and optical engineering r d": {
    "id": "13839e170e8d",
    "company": "Smith & Nephew",
@@ -11450,6 +12150,23 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-18"
   },
+  "northropgrumman.com::aeronautical integration and test engineer level 1 or level 2": {
+   "id": "1d4dd62c03ac",
+   "company": "Northrop Grumman",
+   "companyUrl": "https://aplyr.ai/companies/northropgrumman?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Aeronautical Integration and Test Engineer Level 1 or Level 2",
+   "locations": [
+    "United States-Alabama-Huntsville"
+   ],
+   "level": "Junior",
+   "section": "hw",
+   "posted": "2026-11-17",
+   "added": "2026-11-18T08:01:27.000Z",
+   "pay": "$72.7k–$131.4k/yr",
+   "url": "https://aplyr.ai/jobs/1d4dd62c03ac/aeronautical-integration-and-test-engineer-level-1-or-level-2?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "salesforce.com::gtm strategy and operations associate analyst": {
    "id": "8e800dc70def",
    "company": "Salesforce",
@@ -11603,6 +12320,22 @@
    "url": "https://aplyr.ai/jobs/1af46d02814f/asylum-program-data-and-operations-intern-unpaid?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-18"
+  },
+  "jabil.com::assistant production supervisor test engineering": {
+   "id": "dcf5892fa35a",
+   "company": "Jabil",
+   "companyUrl": "https://aplyr.ai/companies/jabil?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Assistant Production Supervisor - Test Engineering",
+   "locations": [
+    "Florence, KY"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-17",
+   "added": "2026-11-17T22:50:53.000Z",
+   "url": "https://aplyr.ai/jobs/dcf5892fa35a/assistant-production-supervisor-test-engineering?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-10"
   },
   "northerntrust.com::specialist product manager": {
    "id": "0a8fe9dc2811",
@@ -12043,6 +12776,22 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-29"
   },
+  "gevernova.com::ge vernova electrical intern summer 2027": {
+   "id": "e05729baf132",
+   "company": "GE Vernova",
+   "companyUrl": "https://aplyr.ai/companies/gevernova?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "GE Vernova Electrical Intern - Summer 2027",
+   "locations": [
+    "Salem VA USA"
+   ],
+   "level": "Intern",
+   "section": "hw",
+   "posted": "2026-11-16",
+   "added": "2026-11-30T14:18:57.000Z",
+   "url": "https://aplyr.ai/jobs/e05729baf132/ge-vernova-electrical-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "rockwool.com::associate product mgmt intern 1 year duration full time in chicago il": {
    "id": "63801ec82cb5",
    "company": "ROCKWOOL Group",
@@ -12091,6 +12840,24 @@
    "url": "https://aplyr.ai/jobs/502466cb2307/pcb-layout-design-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-16"
+  },
+  "newschool.edu::front end developer ui ux designer student assistant specialist": {
+   "id": "dfaab3307ab0",
+   "company": "The New School",
+   "companyUrl": "https://aplyr.ai/companies/newschool?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Front End Developer & UI/UX Designer - Student Assistant Specialist",
+   "locations": [
+    "N - 66 Fifth Avenue",
+    "New York City, NY"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-16",
+   "added": "2026-11-30T14:18:57.000Z",
+   "pay": "$16–$21/hr",
+   "url": "https://aplyr.ai/jobs/dfaab3307ab0/front-end-developer-uiux-designer-student-assistant-specialist?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "kla.com::firmware intern": {
    "id": "1a7af05a4cd5",
@@ -12316,22 +13083,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-16"
   },
-  "ups.com::aircraft engineer level 1": {
-   "id": "68aa32107466",
-   "company": "UPS",
-   "companyUrl": "https://aplyr.ai/companies/ups?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Aircraft Engineer Level 1",
-   "locations": [
-    "US - AIR GROUP BUILDING (KYARP)"
-   ],
-   "level": "Junior",
-   "section": "data",
-   "posted": "2026-11-16",
-   "added": "2026-11-16T22:01:02.000Z",
-   "url": "https://aplyr.ai/jobs/68aa32107466/aircraft-engineer-level-1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-16"
-  },
   "fanaticscollectibles.com::summer 2027 internship product management intern": {
    "id": "a035d72b63b7",
    "company": "Fanatics Collectibles",
@@ -12420,7 +13171,10 @@
    "companyUrl": "https://aplyr.ai/companies/pacelabs?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
    "title": "Client Services Tech 1",
    "locations": [
-    "Oldsmar, FL"
+    "Oldsmar, FL",
+    "Morgantown, WV",
+    "Huntersville, NC",
+    "Pompano Beach, FL"
    ],
    "level": "Junior",
    "section": "swe",
@@ -12509,6 +13263,22 @@
    "url": "https://aplyr.ai/jobs/f4d2ca2d56ef/cybersecurity-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-28"
+  },
+  "insmed.com::summer intern gxp ai compliance documentation": {
+   "id": "c5d7615f2922",
+   "company": "Insmed",
+   "companyUrl": "https://aplyr.ai/companies/insmed?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Summer Intern – GxP AI Compliance & Documentation",
+   "locations": [
+    "NJ Corporate Headquarters"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-11-14",
+   "added": "2026-12-02T00:12:12.000Z",
+   "url": "https://aplyr.ai/jobs/c5d7615f2922/summer-intern-gxp-ai-compliance-documentation?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "bloomenergy.com::electrical engineering intern masters": {
    "id": "603f0deb4d9f",
@@ -12626,23 +13396,6 @@
    "url": "https://aplyr.ai/jobs/3114e2b7902e/product-analyst-navigator-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-26"
-  },
-  "microsoft.com::research intern ai coding agents": {
-   "id": "63e50287a26b",
-   "company": "Microsoft",
-   "companyUrl": "https://aplyr.ai/companies/microsoft?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Research Intern - AI Coding Agents",
-   "locations": [
-    "United States, Washington, Redmond"
-   ],
-   "level": "Intern",
-   "section": "data",
-   "posted": "2026-11-13",
-   "added": "2026-11-14T06:31:40.000Z",
-   "pay": "$6,810–$14,610/mo",
-   "url": "https://aplyr.ai/jobs/63e50287a26b/research-intern-ai-coding-agents?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-14"
   },
   "samsung.com/semiconductor::intern ml compiler kernel auto tuning": {
    "id": "c9ff7ac9df88",
@@ -12877,6 +13630,38 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-12-01"
   },
+  "costargroup.com::associate security engineer richmond va": {
+   "id": "2b62f3c788bb",
+   "company": "CoStar Group",
+   "companyUrl": "https://aplyr.ai/companies/costargroup?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Security Engineer - Richmond, VA",
+   "locations": [
+    "US-VA Richmond"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-13",
+   "added": "2026-11-30T14:18:57.000Z",
+   "url": "https://aplyr.ai/jobs/2b62f3c788bb/associate-security-engineer-richmond-va?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "costargroup.com::associate security engineer arlington va": {
+   "id": "298ccb9f5faa",
+   "company": "CoStar Group",
+   "companyUrl": "https://aplyr.ai/companies/costargroup?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Security Engineer - Arlington, VA",
+   "locations": [
+    "US-VA Arlington"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-13",
+   "added": "2026-11-30T14:18:57.000Z",
+   "url": "https://aplyr.ai/jobs/298ccb9f5faa/associate-security-engineer-arlington-va?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "costargroup.com::security engineer intern richmond va": {
    "id": "8d5db2819f08",
    "company": "CoStar Group",
@@ -12924,6 +13709,22 @@
    "url": "https://aplyr.ai/jobs/f22db87484b6/it-asset-management-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-01"
+  },
+  "resilience.com::associate ii quality assurance day shift": {
+   "id": "0e78bbf4b78f",
+   "company": "National Resilience",
+   "companyUrl": "https://aplyr.ai/companies/resilience?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate II, Quality Assurance (Day Shift)",
+   "locations": [
+    "USA - OH - West Chester"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-13",
+   "added": "2026-11-30T14:18:57.000Z",
+   "url": "https://aplyr.ai/jobs/0e78bbf4b78f/associate-ii-quality-assurance-day-shift?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "postman.com::ai engineer intern": {
    "id": "68540bd7ad5a",
@@ -13264,23 +14065,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-13"
   },
-  "servicenow.com::product security intern": {
-   "id": "7d87edb2d825",
-   "company": "ServiceNow",
-   "companyUrl": "https://aplyr.ai/companies/servicenow?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Product Security Intern",
-   "locations": [
-    "San Diego"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-11-12",
-   "added": "2026-11-13T05:49:57.000Z",
-   "pay": "$62.89/hr",
-   "url": "https://aplyr.ai/jobs/7d87edb2d825/product-security-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-13"
-  },
   "lockheedmartin.com::computer engineer intern": {
    "id": "8a8ae4667b83",
    "company": "Lockheed Martin",
@@ -13505,22 +14289,21 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-10-28"
   },
-  "lockheedmartin.com::systems integration test engineer asc e1": {
-   "id": "7f2a15af1cc8",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Systems Integration/Test Engineer Asc - E1",
+  "cmegroup.com::software engineering fellowship summer 2027": {
+   "id": "3dfe892c9a3a",
+   "company": "CME Group",
+   "companyUrl": "https://aplyr.ai/companies/cmegroup?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Software Engineering Fellowship - Summer 2027",
    "locations": [
-    "Sunnyvale, CA"
+    "Chicago - 20 S. Wacker"
    ],
-   "level": "Junior",
+   "level": "Intern",
    "section": "swe",
    "posted": "2026-11-12",
-   "added": "2026-11-13T11:35:01.000Z",
-   "pay": "$72.8k–$135.2k/yr",
-   "url": "https://aplyr.ai/jobs/7f2a15af1cc8/systems-integrationtest-engineer-asc-e1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "added": "2026-11-30T14:18:57.000Z",
+   "url": "https://aplyr.ai/jobs/3dfe892c9a3a/software-engineering-fellowship-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-12-05"
   },
   "ais.com::junior information system security officer isso": {
    "id": "ad305a52a6ab",
@@ -13537,6 +14320,22 @@
    "url": "https://aplyr.ai/jobs/ad305a52a6ab/junior-information-system-security-officer-isso?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-26"
+  },
+  "rfcuny.org::help desk representative": {
+   "id": "4b60f480a6ba",
+   "company": "RFCUNY",
+   "companyUrl": "https://aplyr.ai/companies/rfcuny?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Help Desk Representative",
+   "locations": [
+    "New York, NY"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-12",
+   "added": "2026-11-29T14:16:49.000Z",
+   "url": "https://aplyr.ai/jobs/4b60f480a6ba/help-desk-representative?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "lockheedmartin.com::cyber systems security engineering asc early career": {
    "id": "ec8ac5ed88c8",
@@ -13623,6 +14422,22 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-12"
   },
+  "tandemdiabetes.com::software test engineer i systems test": {
+   "id": "99f2090af204",
+   "company": "Tandem Diabetes Care",
+   "companyUrl": "https://aplyr.ai/companies/tandemdiabetes?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Software Test Engineer I (Systems Test)",
+   "locations": [
+    "California - High Bluff"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-12",
+   "added": "2026-11-29T02:01:06.000Z",
+   "url": "https://aplyr.ai/jobs/99f2090af204/software-test-engineer-i-systems-test?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
   "servicenow.com::assoc security engineering automation intern": {
    "id": "3ee5c0456da8",
    "company": "ServiceNow",
@@ -13673,6 +14488,54 @@
    "url": "https://aplyr.ai/jobs/c426d2c8ef1c/assoc-information-security-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-12"
+  },
+  "medline.com::quality control inspector i 1st shift m f": {
+   "id": "7421d043f5fe",
+   "company": "Medline",
+   "companyUrl": "https://aplyr.ai/companies/medline?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Quality Control Inspector I - 1st Shift M-F",
+   "locations": [
+    "Glens Falls, New York"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-12",
+   "added": "2026-11-29T01:51:02.000Z",
+   "url": "https://aplyr.ai/jobs/7421d043f5fe/quality-control-inspector-i-1st-shift-m-f?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "covanta.com::summer 2027 intern electrical and instrumentation": {
+   "id": "22d6f386c44c",
+   "company": "Covanta",
+   "companyUrl": "https://aplyr.ai/companies/covanta?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Summer 2027 Intern - Electrical and Instrumentation",
+   "locations": [
+    "USA, PA, Chester"
+   ],
+   "level": "Intern",
+   "section": "hw",
+   "posted": "2026-11-12",
+   "added": "2026-11-28T01:41:01.000Z",
+   "url": "https://aplyr.ai/jobs/22d6f386c44c/summer-2027-intern-electrical-and-instrumentation?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "cdkglobal.com::associate software engineer": {
+   "id": "46d75a923a4c",
+   "company": "CDK Global",
+   "companyUrl": "https://aplyr.ai/companies/cdkglobal?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Software Engineer",
+   "locations": [
+    "Austin, TX"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-12",
+   "added": "2026-11-27T01:01:13.000Z",
+   "url": "https://aplyr.ai/jobs/46d75a923a4c/associate-software-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "hcsc.com::early careers automation programmer intern": {
    "id": "4ba1adf03690",
@@ -13998,40 +14861,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-18"
   },
-  "formlabs.com::electrical engineering intern summer 2027": {
-   "id": "6016f60a58fc",
-   "company": "Formlabs Internships",
-   "companyUrl": "https://aplyr.ai/companies/formlabs?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Electrical Engineering Intern (Summer 2027)",
-   "locations": [
-    "Somerville, MA"
-   ],
-   "level": "Intern",
-   "section": "hw",
-   "posted": "2026-11-11",
-   "added": "2026-11-27T14:29:45.000Z",
-   "pay": "$1,575–$1,950/2wk",
-   "url": "https://aplyr.ai/jobs/6016f60a58fc/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-27"
-  },
-  "lockheedmartin.com::ai research engineer intern": {
-   "id": "bdaf238c4c96",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "AI Research Engineer Intern",
-   "locations": [
-    "Virtual Three, AL"
-   ],
-   "level": "Intern",
-   "section": "data",
-   "posted": "2026-11-11",
-   "added": "2026-11-12T11:34:24.000Z",
-   "pay": "$18.31–$35.19/hr",
-   "url": "https://aplyr.ai/jobs/bdaf238c4c96/ai-research-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-12"
-  },
   "lockheedmartin.com::radio frequency rf engineering intern": {
    "id": "3923e74caff6",
    "company": "Lockheed Martin",
@@ -14201,21 +15030,21 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-12"
   },
-  "tmx.com::it support intern": {
-   "id": "86635b490adc",
-   "company": "TMX Group",
-   "companyUrl": "https://aplyr.ai/companies/tmx?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "IT Support Intern",
+  "clarios.com::quality intern toledo oh summer 2027": {
+   "id": "6a496214a445",
+   "company": "Clarios",
+   "companyUrl": "https://aplyr.ai/companies/clarios?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Quality Intern - Toledo, OH (Summer 2027)",
    "locations": [
-    "Montreal - 1190 av. des Canadiens-de-Montreal"
+    "United States, Ohio, Holland"
    ],
    "level": "Intern",
    "section": "swe",
    "posted": "2026-11-11",
-   "added": "2026-11-27T14:32:39.000Z",
-   "url": "https://aplyr.ai/jobs/86635b490adc/it-support-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "added": "2026-11-29T14:19:36.000Z",
+   "url": "https://aplyr.ai/jobs/6a496214a445/quality-intern-toledo-oh-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-27"
+   "firstSeen": "2026-12-05"
   },
   "newrez.com::2027 summer internship software developer": {
    "id": "1549b9f13b2c",
@@ -14232,6 +15061,22 @@
    "url": "https://aplyr.ai/jobs/1549b9f13b2c/2027-summer-internship-software-developer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-12-01"
+  },
+  "smith-nephew.com::design quality engineer 2": {
+   "id": "c6c0125597b2",
+   "company": "Smith & Nephew",
+   "companyUrl": "https://aplyr.ai/companies/smith-nephew?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Design Quality Engineer 2",
+   "locations": [
+    "Austin, TX"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-26T14:18:10.000Z",
+   "url": "https://aplyr.ai/jobs/c6c0125597b2/design-quality-engineer-2?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "guidehouse.com::junior support specialist fraud analytics junior consultant": {
    "id": "5582eeccfb24",
@@ -14339,21 +15184,149 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-29"
   },
-  "amentum.com::entry level electrical engineer": {
-   "id": "04a31c12f529",
+  "amentum.com::systems administrator 2 windows part time": {
+   "id": "a3d174a640bb",
    "company": "Amentum",
    "companyUrl": "https://aplyr.ai/companies/amentum?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Entry Level Electrical Engineer",
+   "title": "Systems Administrator 2 (Windows) PART-TIME",
    "locations": [
-    "US-IN-Crane"
+    "US-HI-Waimea"
    ],
-   "level": "New grad",
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T02:01:06.000Z",
+   "url": "https://aplyr.ai/jobs/a3d174a640bb/systems-administrator-2-windows-part-time?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "amentum.com::cybersecurity systems analyst associate": {
+   "id": "ca48496d1031",
+   "company": "Amentum",
+   "companyUrl": "https://aplyr.ai/companies/amentum?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Cybersecurity Systems Analyst (Associate)",
+   "locations": [
+    "US-FL-Tampa"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T02:01:06.000Z",
+   "url": "https://aplyr.ai/jobs/ca48496d1031/cybersecurity-systems-analyst-associate?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "amentum.com::quality assurance specialist": {
+   "id": "4d48ecf1fbcd",
+   "company": "Amentum",
+   "companyUrl": "https://aplyr.ai/companies/amentum?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Quality Assurance Specialist",
+   "locations": [
+    "US-HI-Waimea"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T02:01:06.000Z",
+   "url": "https://aplyr.ai/jobs/4d48ecf1fbcd/quality-assurance-specialist?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "amentum.com::personnel security specialist i adjudicator": {
+   "id": "49c1079a22f1",
+   "company": "Amentum",
+   "companyUrl": "https://aplyr.ai/companies/amentum?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Personnel Security Specialist I Adjudicator",
+   "locations": [
+    "US-VA-Springfield"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T02:01:06.000Z",
+   "url": "https://aplyr.ai/jobs/49c1079a22f1/personnel-security-specialist-i-adjudicator?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "psu.edu::rf sensor engineering intern": {
+   "id": "0c1dcc62e265",
+   "company": "Pennsylvania State University",
+   "companyUrl": "https://aplyr.ai/companies/psu?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "RF/Sensor Engineering Intern",
+   "locations": [
+    "Penn State University Park"
+   ],
+   "level": "Intern",
    "section": "hw",
    "posted": "2026-11-11",
    "added": "2026-11-29T02:01:06.000Z",
-   "url": "https://aplyr.ai/jobs/04a31c12f529/entry-level-electrical-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "url": "https://aplyr.ai/jobs/0c1dcc62e265/rfsensor-engineering-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-29"
+   "firstSeen": "2026-12-05"
+  },
+  "jackson.com::cyber posture vulnerability mgmt analyst i": {
+   "id": "0e847d121360",
+   "company": "Jackson",
+   "companyUrl": "https://aplyr.ai/companies/jackson?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Cyber Posture & Vulnerability Mgmt Analyst I",
+   "locations": [
+    "Lansing, MI"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T01:51:02.000Z",
+   "url": "https://aplyr.ai/jobs/0e847d121360/cyber-posture-vulnerability-mgmt-analyst-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "medline.com::qc inspector ii 1st shift": {
+   "id": "435de295c75e",
+   "company": "Medline",
+   "companyUrl": "https://aplyr.ai/companies/medline?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "QC Inspector II (1st Shift)",
+   "locations": [
+    "MFG- Neptune, NJ"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T01:51:02.000Z",
+   "url": "https://aplyr.ai/jobs/435de295c75e/qc-inspector-ii-1st-shift?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "medline.com::business analyst associate": {
+   "id": "6334ddabf58e",
+   "company": "Medline",
+   "companyUrl": "https://aplyr.ai/companies/medline?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Business Analyst Associate",
+   "locations": [
+    "Northfield, Illinois"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T01:51:02.000Z",
+   "url": "https://aplyr.ai/jobs/6334ddabf58e/business-analyst-associate?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
+  },
+  "medline.com::quality control inspector i": {
+   "id": "5201679639c4",
+   "company": "Medline",
+   "companyUrl": "https://aplyr.ai/companies/medline?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Quality Control Inspector I",
+   "locations": [
+    "OPS- Temecula, CA B49"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T01:51:02.000Z",
+   "url": "https://aplyr.ai/jobs/5201679639c4/quality-control-inspector-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-05"
   },
   "vizientinc.com::2027 summer internship spend management insights": {
    "id": "480321fc5262",
@@ -17055,22 +18028,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-29"
   },
-  "davidyurman.com::strategic analytics intern": {
-   "id": "d12b11f361eb",
-   "company": "David Yurman",
-   "companyUrl": "https://aplyr.ai/companies/davidyurman?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Strategic Analytics Intern",
-   "locations": [
-    "New York, NY"
-   ],
-   "level": "Intern",
-   "section": "data",
-   "posted": "2026-11-02",
-   "added": "2026-11-30T14:18:57.000Z",
-   "url": "https://aplyr.ai/jobs/d12b11f361eb/strategic-analytics-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-12-01"
-  },
   "vcuhealth.org::new graduate rn transplant surgical progressive care unit rotating": {
    "id": "53e570286cef",
    "company": "VCU Health",
@@ -17840,23 +18797,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-29"
   },
-  "southstatebank.com::correspondent credit analyst intern": {
-   "id": "3f82ce4c023e",
-   "company": "SouthState Bank",
-   "companyUrl": "https://aplyr.ai/companies/southstatebank?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Correspondent Credit Analyst Intern",
-   "locations": [
-    "Remote Opportunity - VA, NC, SC, GA, FL, AL, TX, & CO"
-   ],
-   "remote": true,
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-10-30",
-   "added": "2026-11-29T14:19:36.000Z",
-   "url": "https://aplyr.ai/jobs/3f82ce4c023e/correspondent-credit-analyst-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-29"
-  },
   "torchtechnologies.com::junior radar modeling and simulation engineer": {
    "id": "ea183e0a680f",
    "company": "Torch Technologies",
@@ -18214,6 +19154,23 @@
    "url": "https://aplyr.ai/jobs/2622ce31c873/data-science-ai-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-10-31"
+  },
+  "lockheedmartin.com::electronics engineer asc early career": {
+   "id": "830007327677",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Electronics Engineer Asc - Early Career",
+   "locations": [
+    "Littleton, CO"
+   ],
+   "level": "New grad",
+   "section": "hw",
+   "posted": "2026-10-30",
+   "added": "2026-10-30T11:35:21.000Z",
+   "pay": "$65.5k–$121.7k/yr",
+   "url": "https://aplyr.ai/jobs/830007327677/electronics-engineer-asc-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-10-30"
   },
   "manh.com::software engineer early career": {
    "id": "53d2cd1c7d13",
@@ -19287,23 +20244,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-10-29"
   },
-  "lockheedmartin.com::strategic operations research analyst associate early career": {
-   "id": "8f4308ff52b3",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Strategic Operations Research Analyst Associate - Early Career",
-   "locations": [
-    "King of Prussia, PA"
-   ],
-   "level": "New grad",
-   "section": "data",
-   "posted": "2026-10-28",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$65.5k–$121.7k/yr",
-   "url": "https://aplyr.ai/jobs/8f4308ff52b3/strategic-operations-research-analyst-associate-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-31"
-  },
   "intuitive.com::manufacturing software engineering intern": {
    "id": "4ef9fc1ef15b",
    "company": "Intuitive Surgical",
@@ -19692,6 +20632,23 @@
    "url": "https://aplyr.ai/jobs/71f43bffa936/formal-verification-engineer-new-college-grad-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-09"
+  },
+  "lockheedmartin.com::ai supply chain intelligence intern": {
+   "id": "a6e59b5b7ed6",
+   "company": "Lockheed Martin",
+   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "AI/ Supply Chain Intelligence Intern",
+   "locations": [
+    "Virtual Four, MI"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-10-28",
+   "added": "2026-10-28T11:35:09.000Z",
+   "pay": "$24.37–$38.71/hr",
+   "url": "https://aplyr.ai/jobs/a6e59b5b7ed6/ai-supply-chain-intelligence-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-10-22"
   },
   "poet.com::it service specialist intern summer 2027": {
    "id": "6cd4901cab76",
@@ -20297,22 +21254,6 @@
    "posted": "2026-10-26",
    "added": "2026-10-26T22:51:15.000Z",
    "url": "https://aplyr.ai/jobs/b817e891267f/quality-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
-  },
-  "jabil.com::assistant production supervisor test engineering": {
-   "id": "4ffecd451d96",
-   "company": "Jabil",
-   "companyUrl": "https://aplyr.ai/companies/jabil?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Assistant Production Supervisor - Test Engineering",
-   "locations": [
-    "Florence, KY"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-26T22:51:15.000Z",
-   "url": "https://aplyr.ai/jobs/4ffecd451d96/assistant-production-supervisor-test-engineering?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-10"
   },
@@ -25315,23 +26256,6 @@
    "sponsorsH1B": true,
    "firstSeen": "2026-11-17"
   },
-  "symbotic.com::intern machine learning ops": {
-   "id": "a60c8ae4ab84",
-   "company": "Symbotic",
-   "companyUrl": "https://aplyr.ai/companies/symbotic?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Intern- Machine Learning Ops",
-   "locations": [
-    "USA Wilmington, MA - HQ"
-   ],
-   "level": "Intern",
-   "section": "data",
-   "posted": "2026-10-08",
-   "added": "2026-11-17T00:21:03.000Z",
-   "pay": "$32–$41.80/hr",
-   "url": "https://aplyr.ai/jobs/a60c8ae4ab84/intern-machine-learning-ops?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-17"
-  },
   "gm.com::2027 summer intern autonomous driving software engineer bachelor s master s": {
    "id": "ce9669d5b4d7",
    "company": "General Motors",
@@ -25566,6 +26490,428 @@
    "url": "https://aplyr.ai/jobs/b46469622ea3/pcb-layout-automation-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-10"
+  }
+ },
+ "closed": {
+  "bd.com::associate quality engineer": {
+   "id": "6ae0b521d8b6",
+   "company": "Becton Dickinson",
+   "companyUrl": "https://aplyr.ai/companies/bd?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Quality Engineer",
+   "locations": [
+    "USA NE - Columbus (East)"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-04T20:10:56.000Z",
+   "url": "https://aplyr.ai/jobs/6ae0b521d8b6/associate-quality-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-04",
+   "closedAt": "2026-12-05"
+  },
+  "abbvie.com::associate front end software engineer ii": {
+   "id": "80849e3f31d5",
+   "company": "AbbVie",
+   "companyUrl": "https://aplyr.ai/companies/abbvie?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Front-End Software Engineer II",
+   "locations": [
+    "North Chicago"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-04T05:52:18.000Z",
+   "pay": "$65.5k–$125.5k/yr",
+   "url": "https://aplyr.ai/jobs/80849e3f31d5/associate-front-end-software-engineer-ii?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-04",
+   "closedAt": "2026-12-05"
+  },
+  "abbvie.com::associate data engineer i": {
+   "id": "f8d623323a1e",
+   "company": "AbbVie",
+   "companyUrl": "https://aplyr.ai/companies/abbvie?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Data Engineer I",
+   "locations": [
+    "Mettawa"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-04",
+   "added": "2026-12-04T05:52:18.000Z",
+   "pay": "$58,656–$103,500/yr",
+   "url": "https://aplyr.ai/jobs/f8d623323a1e/associate-data-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-04",
+   "closedAt": "2026-12-05"
+  },
+  "abbvie.com::associate full stack software engineer ii": {
+   "id": "d458ceee1a22",
+   "company": "AbbVie",
+   "companyUrl": "https://aplyr.ai/companies/abbvie?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Full-Stack Software Engineer II",
+   "locations": [
+    "Mettawa"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-04T05:52:18.000Z",
+   "pay": "$65.5k–$125.5k/yr",
+   "url": "https://aplyr.ai/jobs/d458ceee1a22/associate-full-stack-software-engineer-ii?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-04",
+   "closedAt": "2026-12-05"
+  },
+  "abbvie.com::associate data engineer ii": {
+   "id": "b37511ccf3bc",
+   "company": "AbbVie",
+   "companyUrl": "https://aplyr.ai/companies/abbvie?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Data Engineer II",
+   "locations": [
+    "Mettawa"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-12-04",
+   "added": "2026-12-04T05:52:18.000Z",
+   "pay": "$65.5k–$125.5k/yr",
+   "url": "https://aplyr.ai/jobs/b37511ccf3bc/associate-data-engineer-ii?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-04",
+   "closedAt": "2026-12-05"
+  },
+  "fedex.com::full stack developer i": {
+   "id": "323a54bfad2b",
+   "company": "FedEx Freight",
+   "companyUrl": "https://aplyr.ai/companies/fedex?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Full Stack Developer I",
+   "locations": [
+    "FXF-US/USA/FXFGO/Corporate Headquarters"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-04T00:52:14.000Z",
+   "url": "https://aplyr.ai/jobs/323a54bfad2b/full-stack-developer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-04",
+   "closedAt": "2026-12-05"
+  },
+  "trace3.com::cloud engineer i": {
+   "id": "aa9223bdb694",
+   "company": "Trace3",
+   "companyUrl": "https://aplyr.ai/companies/trace3?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Cloud Engineer I",
+   "locations": [
+    "Denver, CO"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-04",
+   "added": "2026-12-04T07:45:50.000Z",
+   "pay": "$85,001–$103,371/yr",
+   "url": "https://aplyr.ai/jobs/aa9223bdb694/cloud-engineer-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-04",
+   "closedAt": "2026-12-05"
+  },
+  "workato.com::intern product management": {
+   "id": "1fa0349d18b9",
+   "company": "Workato",
+   "companyUrl": "https://aplyr.ai/companies/workato?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Intern, Product Management",
+   "locations": [
+    "Palo Alto, California"
+   ],
+   "level": "Intern",
+   "section": "pm",
+   "posted": "2026-12-03",
+   "added": "2026-12-03T08:01:49.000Z",
+   "url": "https://aplyr.ai/jobs/1fa0349d18b9/intern-product-management?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-03",
+   "closedAt": "2026-12-05"
+  },
+  "materion.com::associate quality engineer": {
+   "id": "07d24760a13f",
+   "company": "Materion",
+   "companyUrl": "https://aplyr.ai/companies/materion?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Associate Quality Engineer",
+   "locations": [
+    "Westford, MA"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-02",
+   "added": "2026-12-02T22:42:40.000Z",
+   "url": "https://aplyr.ai/jobs/07d24760a13f/associate-quality-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-03",
+   "closedAt": "2026-12-05"
+  },
+  "mskcc.org::security guard i nyc sites full time must be flexible": {
+   "id": "154e4bdecdc8",
+   "company": "Memorial Sloan Kettering Cancer Center",
+   "companyUrl": "https://aplyr.ai/companies/mskcc?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Security Guard I - NYC Sites Full-time(Must be Flexible)",
+   "locations": [
+    "New York, NY"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-02",
+   "added": "2026-12-02T02:33:29.000Z",
+   "url": "https://aplyr.ai/jobs/154e4bdecdc8/security-guard-i-nyc-sites-full-timemust-be-flexible?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-02",
+   "closedAt": "2026-12-05"
+  },
+  "citi.com::banking investment banking summer analyst boston technology software us 2028": {
+   "id": "c785a45c5ec0",
+   "company": "Citigroup",
+   "companyUrl": "https://aplyr.ai/companies/citi?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Banking - Investment Banking, Summer Analyst, Boston Technology Software - US, 2028",
+   "locations": [
+    "Boston Massachusetts United States"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-12-01",
+   "added": "2026-12-01T21:52:14.000Z",
+   "url": "https://aplyr.ai/jobs/c785a45c5ec0/banking-investment-banking-summer-analyst-boston-technology-software-us-2028?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-02",
+   "closedAt": "2026-12-05"
+  },
+  "jpmorganchase.com::credit card fraud specialist i": {
+   "id": "6380b5f694af",
+   "company": "JPMorgan Chase",
+   "companyUrl": "https://aplyr.ai/companies/jpmorganchase?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Credit Card Fraud Specialist I",
+   "locations": [
+    "Heathrow, FL"
+   ],
+   "level": "Junior",
+   "section": "swe",
+   "posted": "2026-12-01",
+   "added": "2026-12-02T11:16:57.000Z",
+   "url": "https://aplyr.ai/jobs/6380b5f694af/credit-card-fraud-specialist-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-03",
+   "closedAt": "2026-12-05"
+  },
+  "servicenow.com::security software engineer intern": {
+   "id": "33bd01cf1681",
+   "company": "ServiceNow",
+   "companyUrl": "https://aplyr.ai/companies/servicenow?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Security Software Engineer Intern",
+   "locations": [
+    "Kirkland"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-11-20",
+   "added": "2026-11-21T05:49:57.000Z",
+   "pay": "$58.96/hr",
+   "url": "https://aplyr.ai/jobs/33bd01cf1681/security-software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-21",
+   "closedAt": "2026-12-05"
+  },
+  "jpmorganchase.com::product associate digital channels healthcare payments": {
+   "id": "8895b7d344fc",
+   "company": "JPMorgan Chase",
+   "companyUrl": "https://aplyr.ai/companies/jpmorganchase?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Product Associate, Digital Channels - Healthcare Payments",
+   "locations": [
+    "Philadelphia, PA"
+   ],
+   "level": "Junior",
+   "section": "pm",
+   "posted": "2026-11-20",
+   "added": "2026-11-21T11:16:26.000Z",
+   "url": "https://aplyr.ai/jobs/8895b7d344fc/product-associate-digital-channels-healthcare-payments?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-21",
+   "closedAt": "2026-12-05"
+  },
+  "pyrotek.com::intern product management": {
+   "id": "78e08c544808",
+   "company": "Pyrotek",
+   "companyUrl": "https://aplyr.ai/companies/pyrotek?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Intern - Product Management",
+   "locations": [
+    "Spokane"
+   ],
+   "level": "Intern",
+   "section": "pm",
+   "posted": "2026-11-18",
+   "added": "2026-11-20T11:03:32.000Z",
+   "pay": "$22/hr",
+   "url": "https://aplyr.ai/jobs/78e08c544808/intern-product-management?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-02",
+   "closedAt": "2026-12-05"
+  },
+  "ups.com::aircraft engineer level 1": {
+   "id": "68aa32107466",
+   "company": "UPS",
+   "companyUrl": "https://aplyr.ai/companies/ups?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Aircraft Engineer Level 1",
+   "locations": [
+    "US - AIR GROUP BUILDING (KYARP)"
+   ],
+   "level": "Junior",
+   "section": "data",
+   "posted": "2026-11-16",
+   "added": "2026-11-16T22:01:02.000Z",
+   "url": "https://aplyr.ai/jobs/68aa32107466/aircraft-engineer-level-1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-16",
+   "closedAt": "2026-12-05"
+  },
+  "microsoft.com::research intern ai coding agents": {
+   "id": "63e50287a26b",
+   "company": "Microsoft",
+   "companyUrl": "https://aplyr.ai/companies/microsoft?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Research Intern - AI Coding Agents",
+   "locations": [
+    "United States, Washington, Redmond"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-11-13",
+   "added": "2026-11-14T06:31:40.000Z",
+   "pay": "$6,810–$14,610/mo",
+   "url": "https://aplyr.ai/jobs/63e50287a26b/research-intern-ai-coding-agents?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-14",
+   "closedAt": "2026-12-05"
+  },
+  "servicenow.com::product security intern": {
+   "id": "7d87edb2d825",
+   "company": "ServiceNow",
+   "companyUrl": "https://aplyr.ai/companies/servicenow?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Product Security Intern",
+   "locations": [
+    "San Diego"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-11-12",
+   "added": "2026-11-13T05:49:57.000Z",
+   "pay": "$62.89/hr",
+   "url": "https://aplyr.ai/jobs/7d87edb2d825/product-security-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-13",
+   "closedAt": "2026-12-05"
+  },
+  "formlabs.com::electrical engineering intern summer 2027": {
+   "id": "6016f60a58fc",
+   "company": "Formlabs Internships",
+   "companyUrl": "https://aplyr.ai/companies/formlabs?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Electrical Engineering Intern (Summer 2027)",
+   "locations": [
+    "Somerville, MA"
+   ],
+   "level": "Intern",
+   "section": "hw",
+   "posted": "2026-11-11",
+   "added": "2026-11-27T14:29:45.000Z",
+   "pay": "$1,575–$1,950/2wk",
+   "url": "https://aplyr.ai/jobs/6016f60a58fc/electrical-engineering-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-27",
+   "closedAt": "2026-12-05"
+  },
+  "tmx.com::it support intern": {
+   "id": "86635b490adc",
+   "company": "TMX Group",
+   "companyUrl": "https://aplyr.ai/companies/tmx?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "IT Support Intern",
+   "locations": [
+    "Montreal - 1190 av. des Canadiens-de-Montreal"
+   ],
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-11-11",
+   "added": "2026-11-27T14:32:39.000Z",
+   "url": "https://aplyr.ai/jobs/86635b490adc/it-support-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-27",
+   "closedAt": "2026-12-05"
+  },
+  "amentum.com::entry level electrical engineer": {
+   "id": "04a31c12f529",
+   "company": "Amentum",
+   "companyUrl": "https://aplyr.ai/companies/amentum?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Entry Level Electrical Engineer",
+   "locations": [
+    "US-IN-Crane"
+   ],
+   "level": "New grad",
+   "section": "hw",
+   "posted": "2026-11-11",
+   "added": "2026-11-29T02:01:06.000Z",
+   "url": "https://aplyr.ai/jobs/04a31c12f529/entry-level-electrical-engineer?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-29",
+   "closedAt": "2026-12-05"
+  },
+  "davidyurman.com::strategic analytics intern": {
+   "id": "d12b11f361eb",
+   "company": "David Yurman",
+   "companyUrl": "https://aplyr.ai/companies/davidyurman?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Strategic Analytics Intern",
+   "locations": [
+    "New York, NY"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-11-02",
+   "added": "2026-11-30T14:18:57.000Z",
+   "url": "https://aplyr.ai/jobs/d12b11f361eb/strategic-analytics-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-12-01",
+   "closedAt": "2026-12-05"
+  },
+  "southstatebank.com::correspondent credit analyst intern": {
+   "id": "3f82ce4c023e",
+   "company": "SouthState Bank",
+   "companyUrl": "https://aplyr.ai/companies/southstatebank?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Correspondent Credit Analyst Intern",
+   "locations": [
+    "Remote Opportunity - VA, NC, SC, GA, FL, AL, TX, & CO"
+   ],
+   "remote": true,
+   "level": "Intern",
+   "section": "swe",
+   "posted": "2026-10-30",
+   "added": "2026-11-29T14:19:36.000Z",
+   "url": "https://aplyr.ai/jobs/3f82ce4c023e/correspondent-credit-analyst-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-29",
+   "closedAt": "2026-12-05"
+  },
+  "symbotic.com::intern machine learning ops": {
+   "id": "a60c8ae4ab84",
+   "company": "Symbotic",
+   "companyUrl": "https://aplyr.ai/companies/symbotic?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
+   "title": "Intern- Machine Learning Ops",
+   "locations": [
+    "USA Wilmington, MA - HQ"
+   ],
+   "level": "Intern",
+   "section": "data",
+   "posted": "2026-10-08",
+   "added": "2026-11-17T00:21:03.000Z",
+   "pay": "$32–$41.80/hr",
+   "url": "https://aplyr.ai/jobs/a60c8ae4ab84/intern-machine-learning-ops?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
+   "sponsorsH1B": true,
+   "firstSeen": "2026-11-17",
+   "closedAt": "2026-12-05"
   },
   "faire.com::applied ai ml scientist intern winter 2027": {
    "id": "ec8eab005153",
@@ -25583,7 +26929,8 @@
    "pay": "$75/hr",
    "url": "https://aplyr.ai/jobs/ec8eab005153/applied-aiml-scientist-intern-winter-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-05"
   },
   "lyft.com::phd machine learning software engineer intern summer 2027": {
    "id": "924f3502b9a0",
@@ -25600,7 +26947,8 @@
    "pay": "$65–$68/hr",
    "url": "https://aplyr.ai/jobs/924f3502b9a0/phd-machine-learning-software-engineer-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-05"
   },
   "purestorage.com::software engineer grad 2027": {
    "id": "3de057866e02",
@@ -25617,7 +26965,8 @@
    "pay": "$137.7k–$168.3k/yr",
    "url": "https://aplyr.ai/jobs/3de057866e02/software-engineer-grad-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-05"
   },
   "purestorage.com::software engineer intern summer 2027": {
    "id": "4b6c068d62b9",
@@ -25633,7 +26982,8 @@
    "added": "2026-10-07T07:15:51.000Z",
    "url": "https://aplyr.ai/jobs/4b6c068d62b9/software-engineer-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-05"
   },
   "db.com::associate": {
    "id": "92caad0b8556",
@@ -25650,7 +27000,8 @@
    "pay": "$16/hr",
    "url": "https://aplyr.ai/jobs/92caad0b8556/associate?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-05"
   },
   "caci.com::network engineer intern summer 2027": {
    "id": "579eafd4d1e0",
@@ -25667,7 +27018,8 @@
    "pay": "$39.4k–$75.9k/yr",
    "url": "https://aplyr.ai/jobs/579eafd4d1e0/network-engineer-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-05"
   },
   "rockwellautomation.com::intern firmware and software test development": {
    "id": "0be69ac8f163",
@@ -25685,7 +27037,8 @@
    "pay": "$22–$32/hr",
    "url": "https://aplyr.ai/jobs/0be69ac8f163/intern-firmware-and-software-test-development?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-25"
+   "firstSeen": "2026-11-25",
+   "closedAt": "2026-12-05"
   },
   "global.abb::ai engineering business systems intern summer 2027": {
    "id": "e77befa2de59",
@@ -25701,7 +27054,8 @@
    "added": "2026-10-18T00:22:00.000Z",
    "url": "https://aplyr.ai/jobs/e77befa2de59/ai-engineering-business-systems-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-05"
   },
   "f5.com::software development engineer intern seattle wa": {
    "id": "15e1d2b886a8",
@@ -25717,7 +27071,8 @@
    "added": "2026-10-17T22:44:43.000Z",
    "url": "https://aplyr.ai/jobs/15e1d2b886a8/software-development-engineer-intern-seattle-wa?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-05"
   },
   "f5.com::software development engineer intern san jose ca": {
    "id": "f71a22b565e6",
@@ -25733,27 +27088,9 @@
    "added": "2026-10-17T22:44:43.000Z",
    "url": "https://aplyr.ai/jobs/f71a22b565e6/software-development-engineer-intern-san-jose-ca?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
+   "firstSeen": "2026-11-10",
+   "closedAt": "2026-12-05"
   },
-  "hpe.com::systems software engineer intern": {
-   "id": "49c8cc41b7fd",
-   "company": "HPE",
-   "companyUrl": "https://aplyr.ai/companies/hpe?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Systems Software Engineer Intern",
-   "locations": [
-    "Bloomington, Minnesota"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-10-05",
-   "added": "2026-10-17T22:28:13.000Z",
-   "pay": "$35–$41/hr",
-   "url": "https://aplyr.ai/jobs/49c8cc41b7fd/systems-software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10"
-  }
- },
- "closed": {
   "caci.com::enterprise monitoring analyst": {
    "id": "a02bcfd253c7",
    "company": "CACI International",
@@ -30445,630 +31782,6 @@
    "url": "https://aplyr.ai/jobs/318f6a2f0c07/cyber-engineer-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
    "sponsorsH1B": true,
    "firstSeen": "2026-11-03",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::software engineer embedded intern summer 2027": {
-   "id": "bab7fdd19811",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Software Engineer (Embedded) Intern - Summer 2027",
-   "locations": [
-    "Highlands Ranch, CO",
-    "Louisville, CO",
-    "Huntsville, AL",
-    "Littleton, CO"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-11-02",
-   "added": "2026-11-03T11:41:19.000Z",
-   "pay": "$22.66–$31.67/hr",
-   "url": "https://aplyr.ai/jobs/bab7fdd19811/software-engineer-embedded-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-03",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::radio frequency engineer early career": {
-   "id": "4fe13b0ad47b",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Radio Frequency Engineer - Early Career",
-   "locations": [
-    "Liverpool, NY",
-    "Colorado Springs, CO"
-   ],
-   "level": "New grad",
-   "section": "hw",
-   "posted": "2026-11-02",
-   "added": "2026-11-03T11:41:19.000Z",
-   "pay": "$67k–$124.4k/yr",
-   "url": "https://aplyr.ai/jobs/4fe13b0ad47b/radio-frequency-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-30",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::dev sec engineering early career": {
-   "id": "5ac62de7a6d2",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Dev Sec Engineering - Early Career",
-   "locations": [
-    "Herndon, VA"
-   ],
-   "remote": true,
-   "level": "New grad",
-   "section": "swe",
-   "posted": "2026-11-02",
-   "added": "2026-11-03T11:41:19.000Z",
-   "pay": "$75.4k–$140k/yr",
-   "url": "https://aplyr.ai/jobs/5ac62de7a6d2/dev-sec-engineering-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-03",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::dev sec ops intern summer 2027": {
-   "id": "5cd61c2688d5",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Dev Sec Ops Intern - Summer 2027",
-   "locations": [
-    "Herndon, VA"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-11-02",
-   "added": "2026-11-03T11:41:19.000Z",
-   "pay": "$22.66–$31.67/hr",
-   "url": "https://aplyr.ai/jobs/5cd61c2688d5/dev-sec-ops-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-03",
-   "closedAt": "2026-11-29"
-  },
-  "tjx.com::loss prevention associate ii newton ma": {
-   "id": "15a310c087c4",
-   "company": "TJX Companies",
-   "companyUrl": "https://aplyr.ai/companies/tjx?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Loss Prevention Associate II Newton MA",
-   "locations": [
-    "Newton, MA 02464"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-02",
-   "added": "2026-11-02T17:12:00.000Z",
-   "pay": "$16.25–$18.60/hr",
-   "url": "https://aplyr.ai/jobs/15a310c087c4/loss-prevention-associate-ii-newton-ma?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-02",
-   "closedAt": "2026-11-29"
-  },
-  "tjx.com::retail loss prevention associate ii dorchester ma": {
-   "id": "a0d044adff98",
-   "company": "TJX Companies",
-   "companyUrl": "https://aplyr.ai/companies/tjx?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Retail Loss Prevention Associate II Dorchester MA",
-   "locations": [
-    "Dorchester, MA 02125"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-11-02",
-   "added": "2026-11-02T17:12:00.000Z",
-   "pay": "$16.25–$18.60/hr",
-   "url": "https://aplyr.ai/jobs/a0d044adff98/retail-loss-prevention-associate-ii-dorchester-ma?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-02",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::electronics engineer asc early career": {
-   "id": "830007327677",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Electronics Engineer Asc - Early Career",
-   "locations": [
-    "Littleton, CO"
-   ],
-   "level": "New grad",
-   "section": "hw",
-   "posted": "2026-10-30",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$65.5k–$121.7k/yr",
-   "url": "https://aplyr.ai/jobs/830007327677/electronics-engineer-asc-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-30",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::cyber software eng asc": {
-   "id": "426ccd65c8f0",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Cyber Software Eng Asc",
-   "locations": [
-    "Littleton, CO",
-    "Huntsville, AL"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-10-29",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$67k–$124.4k/yr",
-   "url": "https://aplyr.ai/jobs/426ccd65c8f0/cyber-software-eng-asc?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-13",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::a ai research engineer asc e1": {
-   "id": "0244ff9ff1f2",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "A/AI Research Engineer Asc - E1",
-   "locations": [
-    "Shelton, CT",
-    "Virtual Three, FL",
-    "Virtual Four, CO",
-    "Virtual One, MA",
-    "Virtual Two, IL"
-   ],
-   "level": "Junior",
-   "section": "data",
-   "posted": "2026-10-29",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$60.3k–$155.5k/yr",
-   "url": "https://aplyr.ai/jobs/0244ff9ff1f2/aai-research-engineer-asc-e1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-30",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::electronics engineer early career": {
-   "id": "0330f898d508",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Electronics Engineer - Early Career",
-   "locations": [
-    "Owego, NY"
-   ],
-   "level": "New grad",
-   "section": "hw",
-   "posted": "2026-10-29",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$58.2k–$108.2k/yr",
-   "url": "https://aplyr.ai/jobs/0330f898d508/electronics-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-30",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::process inspector c": {
-   "id": "9589433c95d1",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Process Inspector C",
-   "locations": [
-    "Stratford, CT"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-10-28",
-   "added": "2026-10-29T11:33:44.000Z",
-   "pay": "$39.53–$42.35/hr",
-   "url": "https://aplyr.ai/jobs/9589433c95d1/process-inspector-c?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-31",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::data engineer junior career": {
-   "id": "6809804c2eef",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Data Engineer (junior career)",
-   "locations": [
-    "Fort Worth, TX",
-    "Littleton, CO",
-    "Marietta, GA",
-    "Palmdale, CA"
-   ],
-   "level": "Junior",
-   "section": "data",
-   "posted": "2026-10-28",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$70.5k–$130.9k/yr",
-   "url": "https://aplyr.ai/jobs/6809804c2eef/data-engineer-junior-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-30",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::environmental functional test asc": {
-   "id": "f9aa6c7121d2",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Environmental & Functional Test Asc",
-   "locations": [
-    "Littleton, CO"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-10-28",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$21.32–$42.33/hr",
-   "url": "https://aplyr.ai/jobs/f9aa6c7121d2/environmental-functional-test-asc?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-31",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::inspector asc": {
-   "id": "be3a99b75ad7",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Inspector Asc",
-   "locations": [
-    "Littleton, CO"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-10-28",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$21.32–$42.33/hr",
-   "url": "https://aplyr.ai/jobs/be3a99b75ad7/inspector-asc?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-21",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::a ai machine learning engineer early career": {
-   "id": "b07933746a72",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "A/AI Machine Learning Engineer - Early Career",
-   "locations": [
-    "King of Prussia, PA",
-    "Sunnyvale, CA",
-    "Littleton, CO",
-    "Herndon, VA"
-   ],
-   "level": "New grad",
-   "section": "data",
-   "posted": "2026-10-28",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$75.4k–$140k/yr",
-   "url": "https://aplyr.ai/jobs/b07933746a72/aai-machine-learning-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-31",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::hardware systems engineer early career": {
-   "id": "0615a9ada854",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Hardware Systems Engineer - Early Career",
-   "locations": [
-    "Owego, NY"
-   ],
-   "level": "New grad",
-   "section": "hw",
-   "posted": "2026-10-28",
-   "added": "2026-10-30T11:35:21.000Z",
-   "pay": "$58.2k–$108.2k/yr",
-   "url": "https://aplyr.ai/jobs/0615a9ada854/hardware-systems-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-31",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::ai supply chain intelligence intern": {
-   "id": "a6e59b5b7ed6",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "AI/ Supply Chain Intelligence Intern",
-   "locations": [
-    "Virtual Four, MI"
-   ],
-   "level": "Intern",
-   "section": "data",
-   "posted": "2026-10-28",
-   "added": "2026-10-28T11:35:09.000Z",
-   "pay": "$24.37–$38.71/hr",
-   "url": "https://aplyr.ai/jobs/a6e59b5b7ed6/ai-supply-chain-intelligence-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-22",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::systems engineering integration software testing intern summer 2027": {
-   "id": "81f6e073b35c",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Systems Engineering & Integration Software Testing Intern - Summer 2027",
-   "locations": [
-    "Colorado Springs, CO"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-10-27",
-   "added": "2026-10-28T11:35:09.000Z",
-   "pay": "$20.14–$28.15/hr",
-   "url": "https://aplyr.ai/jobs/81f6e073b35c/systems-engineering-integration-software-testing-intern-summer-2027?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-28",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::jassm production electrical engineer asc e1": {
-   "id": "3b210efa2930",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "JASSM Production: Electrical Engineer Asc - E1",
-   "locations": [
-    "Orlando, FL"
-   ],
-   "level": "Junior",
-   "section": "hw",
-   "posted": "2026-10-27",
-   "added": "2026-10-28T11:35:09.000Z",
-   "pay": "$58.2k–$108.2k/yr",
-   "url": "https://aplyr.ai/jobs/3b210efa2930/jassm-production-electrical-engineer-asc-e1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-28",
-   "closedAt": "2026-11-29"
-  },
-  "catalent.com::associate quality assurance": {
-   "id": "d7e4255be81e",
-   "company": "Catalent",
-   "companyUrl": "https://aplyr.ai/companies/catalent?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Associate, Quality Assurance",
-   "locations": [
-    "Kansas City, MO"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-10-27",
-   "added": "2026-10-27T22:40:44.000Z",
-   "url": "https://aplyr.ai/jobs/d7e4255be81e/associate-quality-assurance?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-16",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::electronics tech maint 1": {
-   "id": "1487f19aed80",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Electronics Tech Maint 1",
-   "locations": [
-    "Lexington, KY"
-   ],
-   "level": "Junior",
-   "section": "hw",
-   "posted": "2026-10-27",
-   "added": "2026-10-28T11:35:09.000Z",
-   "pay": "$34.67/hr",
-   "url": "https://aplyr.ai/jobs/1487f19aed80/electronics-tech-maint-1?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-20",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::data processing engineer early career": {
-   "id": "8f27a1b6a2c2",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Data Processing Engineer - Early Career",
-   "locations": [
-    "Fort Worth, TX"
-   ],
-   "level": "New grad",
-   "section": "data",
-   "posted": "2026-10-26",
-   "added": "2026-10-27T11:33:48.000Z",
-   "pay": "$70.5k–$130.9k/yr",
-   "url": "https://aplyr.ai/jobs/8f27a1b6a2c2/data-processing-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::test intern": {
-   "id": "703e072d180a",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Test-Intern",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-27T11:33:48.000Z",
-   "pay": "$20.14–$28.15/hr",
-   "url": "https://aplyr.ai/jobs/703e072d180a/test-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::systems engineering it intern": {
-   "id": "6d459660ee02",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Systems Engineering/IT-Intern",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-27T11:33:48.000Z",
-   "pay": "$20.14–$28.15/hr",
-   "url": "https://aplyr.ai/jobs/6d459660ee02/systems-engineeringit-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::information technology intern": {
-   "id": "187c841a41f6",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Information Technology-Intern",
-   "locations": [
-    "Huntsville, AL"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-27T11:33:48.000Z",
-   "url": "https://aplyr.ai/jobs/187c841a41f6/information-technology-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::quality engineer intern college student technical": {
-   "id": "8d553e386089",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Quality Engineer Intern (College Student - Technical)",
-   "locations": [
-    "Troy, AL"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-27T11:33:48.000Z",
-   "pay": "$20.14–$28.15/hr",
-   "url": "https://aplyr.ai/jobs/8d553e386089/quality-engineer-intern-college-student-technical?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-27",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::associate software engineer early career": {
-   "id": "5ee3dfff0ae5",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Associate Software Engineer- Early Career",
-   "locations": [
-    "Mount Laurel, NJ"
-   ],
-   "level": "New grad",
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-28T11:35:09.000Z",
-   "pay": "$61,500–$116,455/yr",
-   "url": "https://aplyr.ai/jobs/5ee3dfff0ae5/associate-software-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-28",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::f 35 information system security officer mcas cherry point early career": {
-   "id": "23f84c1d3fea",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "F-35 Information System Security Officer - MCAS Cherry Point (Early-Career)",
-   "locations": [
-    "Cherry Point, NC"
-   ],
-   "level": "New grad",
-   "section": "swe",
-   "posted": "2026-10-26",
-   "added": "2026-10-28T11:35:09.000Z",
-   "pay": "$52.4k–$97.4k/yr",
-   "url": "https://aplyr.ai/jobs/23f84c1d3fea/f-35-information-system-security-officer-mcas-cherry-point-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-28",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::embedded software engineer asc": {
-   "id": "04e2724b0af3",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Embedded Software Engineer Asc",
-   "locations": [
-    "Grand Prairie, TX"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-10-25",
-   "added": "2026-10-25T11:35:47.000Z",
-   "pay": "$67k–$124.4k/yr",
-   "url": "https://aplyr.ai/jobs/04e2724b0af3/embedded-software-engineer-asc?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-25",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::embedded software engineer intern": {
-   "id": "673d86d49983",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Embedded Software Engineer Intern",
-   "locations": [
-    "Grand Prairie, TX"
-   ],
-   "level": "Intern",
-   "section": "swe",
-   "posted": "2026-10-25",
-   "added": "2026-10-25T11:35:47.000Z",
-   "pay": "$20.14–$28.15/hr",
-   "url": "https://aplyr.ai/jobs/673d86d49983/embedded-software-engineer-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-25",
-   "closedAt": "2026-11-29"
-  },
-  "merck.com::2027 future talent program ai ml biomedical imaging and computational pathology intern": {
-   "id": "e05646f97114",
-   "company": "Merck",
-   "companyUrl": "https://aplyr.ai/companies/merck?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "2027 Future Talent Program - AI/ML Biomedical Imaging and Computational Pathology - Intern",
-   "locations": [
-    "USA - Massachusetts - Cambridge (320 Bent Street)"
-   ],
-   "level": "Intern",
-   "section": "data",
-   "posted": "2026-10-23",
-   "added": "2026-11-16T22:51:14.000Z",
-   "url": "https://aplyr.ai/jobs/e05646f97114/2027-future-talent-program-aiml-biomedical-imaging-and-computational-pathology-i?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-17",
-   "closedAt": "2026-11-29"
-  },
-  "merck.com::2027 future talent program data ai and genome sciences intern": {
-   "id": "88a65acd98d6",
-   "company": "Merck",
-   "companyUrl": "https://aplyr.ai/companies/merck?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "2027 Future Talent Program - Data, AI, and Genome Sciences - Intern",
-   "locations": [
-    "USA - Massachusetts - Cambridge (320 Bent Street)"
-   ],
-   "level": "Intern",
-   "section": "data",
-   "posted": "2026-10-23",
-   "added": "2026-11-16T22:51:14.000Z",
-   "url": "https://aplyr.ai/jobs/88a65acd98d6/2027-future-talent-program-data-ai-and-genome-sciences-intern?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-17",
-   "closedAt": "2026-11-29"
-  },
-  "lockheedmartin.com::cyber systems security engineering integrated watchfloor tier i ii": {
-   "id": "4e218e1304c1",
-   "company": "Lockheed Martin",
-   "companyUrl": "https://aplyr.ai/companies/lockheedmartin?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Cyber Systems Security Engineering - (Integrated Watchfloor Tier I / II)",
-   "locations": [
-    "Hanover, MD"
-   ],
-   "level": "Junior",
-   "section": "swe",
-   "posted": "2026-10-23",
-   "added": "2026-10-24T11:36:23.000Z",
-   "pay": "$91.2k–$169.4k/yr",
-   "url": "https://aplyr.ai/jobs/4e218e1304c1/cyber-systems-security-engineering-integrated-watchfloor-tier-i-ii?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-10-23",
-   "closedAt": "2026-11-29"
-  },
-  "imc.com::software engineer early career": {
-   "id": "aaf463be28fa",
-   "company": "IMC Trading",
-   "companyUrl": "https://aplyr.ai/companies/imc?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=company",
-   "title": "Software Engineer, Early Career",
-   "locations": [
-    "Chicago"
-   ],
-   "level": "New grad",
-   "section": "swe",
-   "posted": "2026-09-30",
-   "added": "2026-10-01T06:15:57.000Z",
-   "pay": "$200k/yr",
-   "url": "https://aplyr.ai/jobs/aaf463be28fa/software-engineer-early-career?utm_source=github&utm_medium=joblist&utm_campaign=h1b-sponsoring-tech-jobs&utm_content=apply",
-   "sponsorsH1B": true,
-   "firstSeen": "2026-11-10",
    "closedAt": "2026-11-29"
   }
  }
